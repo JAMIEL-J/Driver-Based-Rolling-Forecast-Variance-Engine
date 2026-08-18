@@ -1,0 +1,5 @@
+driver,n,mape_pct,bias,bias_pct_of_avg_abs_actual
+customers,62,0.98,1040.3,0.44
+asrpc,62,2.59,-71.5,-0.63
+revenue,62,2.22,828.7,0.12
+net_income,62,137.01,3425.9,12.55

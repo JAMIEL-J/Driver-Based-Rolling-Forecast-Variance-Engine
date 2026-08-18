@@ -1,0 +1,27 @@
+{
+  "generated_by": "scripts/validate_rolling.py",
+  "generated_on": "2026-08-18",
+  "method": "ewma(lam=0.5), adopted via GATE B",
+  "vantages": [
+    "2022-09-30",
+    "2023-09-30",
+    "2024-09-30",
+    "2025-06-30",
+    "2025-12-31"
+  ],
+  "note": "mean abs %% err per horizon. Phase 4 noise floor = this number x |forecast value| of the quarter being decomposed (see PHASE3_CONFIRMATION.md).",
+  "mean_abs_pct_by_horizon": {
+    "revenue": {
+      "1": 1.23,
+      "2": 1.19,
+      "3": 2.15,
+      "4": 2.89
+    },
+    "net_income": {
+      "1": 65.73,
+      "2": 122.87,
+      "3": 76.56,
+      "4": 334.09
+    }
+  }
+}

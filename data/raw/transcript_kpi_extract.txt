@@ -1,0 +1,475 @@
+### 2026-03-31  url=https://ir.hubspot.com/static-files/a4c0bbe9-83ff-47b3-89f6-259fecf58a2e  chars=71736  hits=13
+  - Q1 marked a meaningful milestone for HubSpot as our total customer count reached nearly 300,000 globally, driven by 10,800 net customer additions in the quarter.
+  - This was fueled by the nearly 10,800 net new customers we added during the quarter, with a particular strength in starter customer additions.
+  - Average subscription revenue per customer was $11,700 in Q1, up 6 points year-over- year as reported and 2 points in constant currency.
+  - We continue to expect quarterly net additions in the 9,000 to 10,000 range, along with low- to mid-single digit ASRPC growth in constant currency, with growth ramping throughout 2026.
+  - Customer dollar retention remained healthy in the high-80s, while net revenue retention was 103%, down sequentially as expected, but up over 0.5 point year-over-year.
+  - As a reminder, we typically see a seasonal step down in net revenue retention in Q1 following peak upgrade activity in Q4.
+  - For the full-year 2026, we continue to expect net revenue retention to expand by 1 to 2 points year- over-year, driven by a combination of seat expansion and increasing consumption of credits.
+  - Any color that you can share on what the NRR for that cohort of customers looks like as well?
+  - Kate, maybe you want to answer the NRR question?
+  - Samad, we're not going to talk about cohortized net revenue retention.
+  - But what I would share is that we continue to believe that we can expand net revenue retention 1 to 2 points in 2026.
+  - And so we are looking at the credit adoption as a key driver of net revenue retention, especially in the back half of 2026.
+  - And there's a narrative out there generally in software, not specific to HubSpot that we've entered a harder environment to add net new customers.
+### 2026-06-30  url=https://ir.hubspot.com/static-files/f868efed-4a81-4a8b-b0c9-a68cde86a345  chars=72564  hits=17
+  - We added 7,000 net new customers in Q2, bringing our total customer count to over 306,000, growing 14% year-over-year.
+  - Average subscription revenue per customer was $11,800 in Q2, up four points year-over-year as-reported, and two points in constant currency.
+  - Customer dollar retention remained healthy in the high-80s, while net revenue retention was 102%, down a point year-over-year, as continued seat and credit expansion was offset by other net upgrade headwinds as a result of customer budget optimization.
+  - We now expect quarterly net additions to be approximately 5,000 to 6,000, and ASRPC growth to be in the low to mid-single digits in constant currency.
+  - For the full year of 2026, we expect net revenue retention to be roughly flat year-over-year.
+  - We expect customer dollar retention will remain strong and stable in the high-80s, and we continue to expect net upgrade rates to be pressured in the second half as a result of customer budget optimization.
+  - And in terms of NRR, what gives you that confidence that NRR will be flat?
+  - Are you seeing any kind of churn from customers those who are not [ph] adopting (00:55:31) AI?
+  - But I'll give Yamini a chance to breathe and talk a bit about net revenue retention, what we saw in the quarter and what gives us the conviction that it will be flat this year.
+  - If you think about the net revenue retention in the quarter, I think it's helpful to think about the components of net revenue retention.
+  - And it starts, as it always does, with customer dollar retention.
+  - In Q2, customer dollar retention remained really strong and stable in the high-80s.
+  - That's the foundation that we always count on for a strong customer dollar retention or for a strong net revenue retention.
+  - Seat and credit expansion, which as you know has been a key driver of net revenue retention, continued to benefit NRR this quarter.
+  - Given those trends, we took down our full-year view for net revenue retention to be basically flat to 2026.
+  - Net revenue retention does tend to be higher in Q3 and Q4 with UNBOUND.
+  - All that said, we do think that the actions that we're taking are positioning us really well to drive stronger net revenue retention over time, like lowering the friction for customers to get started with AI use cases, provides an opportunity for expansion over time that will become a tailwind to NRR.
+### 2025-03-31  url=https://ir.hubspot.com/static-files/09358d7f-7b43-49f7-85e5-c03a86705f6e  chars=75034  hits=17
+  - Total customers grew by 19% to over 258,000 globally, fueled by over 10,000 net customer additions in the quarter.
+  - We added over 10,000 net new customers in Q1, modestly above our expectations and ended the quarter with a total of 258,000 customers growing 19% year-over-year.
+  - Average subscription revenue per customer was $11,000 in Q1, down 2% year-over-year in constant currency, and 4% on an as-reported basis.
+  - Over the next few quarters, we expect net additions to moderate to roughly 9,000 and ASRPC growth to be approximately flat.
+  - We continued to see healthy customer dollar retention in Q1 holding in the high-80s.
+  - Net revenue retention was 102% in Q1, down two points sequentially as expected.
+  - For the full year of 2025, we continue to expect net revenue retention to be up a couple of points year-over-year, primarily driven by the impact of our seats-based pricing model change.
+  - I was wondering, when you look at the stability of gross retention and what we see in NRR, what are you seeing from those cohorts of customers as we get to that anniversary mark?
+  - I also shared in my prepared remarks that net revenue retention is likely to be up a couple points this year.
+  - I think that I would answer the question maybe by taking a step back and talking about what we are seeing with net revenue retention, which is really where you see the impact of upgrades show up in our metrics.
+  - (HUBS) Q1 2025 Earnings Call Corrected Transcript 08-May-2025 As you know, net revenue retention was kind of seasonally down a couple of points, but the conversation we had last quarter was that we were going to see net revenue retention up a couple of points in 2025 relative to 2024.
+  - The first is really a continued strong customer dollar retention.
+  - We consistently see customer dollar retention hanging out in the high-80s, which is a very healthy number.
+  - Now, you didn't ask the question, but I'm going to answer it anyway, which is what's going to happen to ASRPC as a result, because that's frankly just an output metric.
+  - In Q1, you saw ASRPC down low single digits, which was in line with what we told you last quarter.
+  - We're going to expect over the next couple of quarters that ASRPC growth is basically going to be flat.
+  - You are right that the net revenue retention increase year-over-year is a combination of healthier seat upgrade rates and the pricing impact.
+### 2025-06-30  url=https://ir.hubspot.com/static-files/6fee59b3-ed48-48c1-b0f2-c172df20388f  chars=78745  hits=16
+  - (HUBS) Q2 2025 Earnings Call Corrected Transcript 06-Aug-2025 grew to 268,000 customers globally, with over 9,700 net customer additions in the quarter.
+  - We added over 9,700 net new customers in Q2, ending the quarter with 268,000 customers, growing 18% year-over-year.
+  - Average subscription revenue per customer was $11,300 in Q2, flat year-over-year in constant currency and up a point on an as reported basis.
+  - We expect net additions for Q3 and Q4 to be at the high end of our 9,000 to 10,000 range, and ASRPC growth in constant currency to be up about a point.
+  - Customer dollar retention remained in the high-80s in Q2.
+  - Net revenue retention was 103%, up roughly a point sequentially, primarily driven by faster seat upgrades.
+  - For the full year of 2025, we expect net revenue retention to be up a couple of points year-over-year, again due to the impact of the seats change.
+  - Corrected Transcript 06-Aug-2025 Q Thank you for taking the question, Kate, on the improved outlook for new customer adds, and then I believe also ASRPC for the back half.
+  - And then as ASRPC expectations is up roughly a point in constant currency in Q3 and Q4.
+  - And that playbook is working, you see it in strong customer dollar retention.
+  - So, NRR improved a point in the quarter, and I know you've talked a lot about seeing some nice seat expansion activity.
+  - It was nice to see the sequential improvement in net revenue retention.
+  - When you think about the drivers of the net revenue retention, like they're very much the same as the ones that we've been talking about for a number of quarters now.
+  - Like it starts again with the healthy customer dollar retention at the foundation.
+  - You're right, the primary reason for the expansion of net revenue retention is the strong seat upgrade performance.
+  - That said, we do still expect that net revenue retention is going to be up a couple of points year-over-year, with call it, flat into Q3 and then a nice step up in Q4 as we start to see more 1-877-FACTSET www.callstreet.com 18 Copyright © 2001-2025 FactSet CallStreet, LLC HubSpot, Inc.
+### 2025-09-30  url=https://ir.hubspot.com/static-files/c60b41a6-d2a8-4cee-8b11-2f0bcd0a5692  chars=76157  hits=19
+  - We added 10,900 net new customers in Q3, bringing our total customer count to 279,000, growing 17% year-over-year.
+  - Average subscription revenue per customer was $11,600 in Q3, up 1 point year-over-year in constant currency and up 3 points on an as-reported basis.
+  - And for ASRPC growth in constant currency to be up roughly 1 point.
+  - Customer dollar retention remained in the high 80s in Q3 and net revenue retention was flat sequentially at 103% as expected.
+  - As I shared last quarter, we expect to see a step up in net revenue retention in Q4, resulting in a couple point improvement in net revenue retention for the full year of 2025.
+  - I think you know that that there are a number of factors that drive ASRPC and it is also a lagging indicator because revenue is the numerator for ASRPC.
+  - We continue to see a number of headwinds and a number of tailwinds around ASRPC growth.
+  - We did see a bit of inflection in the third quarter, with constant currency growth of ASRPC up 1%.
+  - I think if I heard you correctly, you reiterated the outlook for NRR to be a couple points higher this year than last year.
+  - And if that is right, that would be probably the biggest uptick in NRR that you guys have seen over the last several quarters.
+  - I did reiterate that we expect net – we continue to expect net revenue retention to be up a couple points this year.
+  - And it does imply a nice step up in NRR into Q4.
+  - The drivers of net revenue retention are the same as they've been all year.
+  - (HUBS) Q3 2025 Earnings Call Corrected Transcript 05-Nov-2025 dollar retention.
+  - That said, we do think that there's a path for further improvement on net revenue retention over the longer term.
+  - Like we are very confident that we can continue to support really healthy customer dollar retention.
+  - We've talked about the fact that we've seen downgrades stabilize nicely over the last year or so and actually cancellation and downgrades together were a benefit to net revenue retention in 2024.
+  - The pricing model change is resulting in both stronger seat upgrade motions but also we will expect to see a continued tailwind to net revenue retention from the pricing changes on the remaining 50% of our install base that will go through their renewal post the end of 2025.
+  - So again, nothing specific on 2026, but I do believe that this is a business that's capable of delivering higher net revenue retention.
+### 2025-12-31  url=https://ir.hubspot.com/static-files/16e62e09-ab4b-4839-8852-8b1bd09fad95  chars=73858  hits=19
+  - We added 9,800 net new customers in Q4 and more than 40,000 customers for the year.
+  - We continue to see strength in net customer additions aided by the changes.
+  - We added 9,800 net new customers in Q4, bringing our total customer count to over 288,000, growing 16% year-over-year with particular strength in Pro+ customer additions in the quarter.
+  - Average subscription revenue per customer was $11,700 in Q4, up 1 point year-over-year in constant currency and up 3 points on an as reported basis.
+  - (HUBS) Q4 2025 Earnings Call Corrected Transcript 11-Feb-2026 1-877-FACTSET www.callstreet.com 7 Copyright © 2001-2026 FactSet CallStreet, LLC Moving into 2026, we continue to expect net additions in the 9,000 to 10,000 range with low- to mid-single-digit ASRPC growth in constant currency.
+  - Customer dollar retention remained in the high-80s in Q4, while net revenue retention increased sequentially, as expected, to 105%.
+  - For the full year of 2025, net revenue retention was 103.5%, up from 101.8% in 2024, reflecting continued momentum in seat expansion and the benefit from our pricing change.
+  - Looking ahead to 2026, we expect to grow net revenue retention by another 1 to 2 points year-over-year, driven by a combination of continued seat expansion and ramping credit adoption.
+  - As a reminder, we tend to see a seasonal downtick in net revenue retention in Q1, followed by expansion as we move through the year.
+  - As I shared in my prepared remarks, net revenue retention is expected to expand by another 1 to 2 points this year, and we're also expecting that 2026 net new ARR growth is also going to outpace constant currency revenue growth.
+  - I actually think, Taylor, the easiest way to talk about it is through the trends that we're seeing in net revenue retention.
+  - As you know, net revenue retention was up this year, 105% in Q4.
+  - And that did help support net revenue retention in 2025.
+  - It will support net revenue retention in 2026, again, to a similar amount.
+  - And I think like part of the way you should think about it is that the diversification strategy as well as our ability to lead with AI is going to help us continue to drive top-of-the-funnel, which is why you're seeing us double down on our guidance of net customer additions of 9,000 to 10,000 every quarter going forward.
+  - We've been talking about the dynamics with net revenue retention for a number of quarters now.
+  - But we always start the conversation on NRR with customer dollar retention.
+  - And customer dollar retention has remained really strong and consistent for us in the high-80s.
+  - That said, as I shared, we do expect net revenue retention to be up 1 to 2 points next year.
+### 2024-03-31  url=https://ir.hubspot.com/static-files/7b9bd2b1-c857-42c6-9887-4ce9bf0d85ea  chars=62542  hits=19
+  - Total customers grew by 22% year-over-year to over 215,000 customers globally, driven by over 11,700 net customer additions in the quarter.
+  - In the lower end of our segment, we saw continued strength in net customer additions driven by free users upgrading to starter and pricing optimization plays, including our seats model change, driving starter and pro customer growth.
+  - While deal close and upgrade rates remain under pressure, we continue to see strong customer dollar retention in the high 80s, which underscores the value that our unified customer platform delivers for our customers.
+  - And it is the right decision for HubSpot as it will allow us to bring many more customers onto our platform, grow our net revenue retention rate as customers add more seats over time and align pricing with the value we are creating from our AI-powered smart CRM Okay.
+  - We added over 11,700 net new customers in the quarter, including the onetime addition of nearly 800 customers from the acquisition o Clearbit.
+  - Average subscription revenue per customer was $11,400, flat in constant currency and up 1% year-over-year on an as-reported basis.
+  - As I shared in February, we expect to maintain net customer additions around $10,000 per quarter throughout 2024 with ASRPC down low single digits in constant currency.
+  - Gross retention held in the high 80s in Q1, and net revenue retention was 101% or 102% if you remove the impact of Clearbit in the quarter.
+  - We expect similar trends to continue in the near term with net revenue retention holding around current levels throughout 2024.
+  - Can you help us understand how much of that is more traction with larger customers offsetting SMB weakness?
+  - And more importantly, what we really look for is when people buy HubSpot, they stay with HubSpot, which we see in that high 80s customer dollar retention.
+  - And what we specifically saw was a faster adoption by customers of the seat-driving model.
+  - It's about a 6- to 8-point improvement in net revenue retention depending on the addition.
+  - Inc., Research Division I wanted to dive in on NRR.
+  - Net revenue retention in the quarter was 1.02 for the organic business.
+  - We've consistently seen that customer dollar retention has held for us really strongly in the high 80s, and we saw that again in Q1.
+  - What was the thought process on leaving the Chief Customer Officer role on Could there be opportunities to drive more alignment between customer success, sales and marketing as a result?
+  - Yes, we announced that our Chief Customer Officer, Rob, left early April.
+  - Maybe to step back a few years ago, we needed the Chief Customer Officer role, and we needed the role to bring together marketing, sales, customer success and set of their unified strategy.
+### 2024-06-30  url=https://ir.hubspot.com/static-files/13f55f7e-ffeb-4d3c-b75c-8dfc09a86092  chars=62583  hits=16
+  - Total customers grew to 228,000 customers globally, driven by over 11,200 net customer additions in the quarter.
+  - We continue to see solid expansion trends with a multipoint increase in net revenue retention rate at month 3 for customers on the new pricing model as they buy exactly what they and expand when they need more.
+  - More importantly, it has led to strong retention with customer dollar retention consistently in the high 80s.
+  - Average subscription revenue per customer was $11,200, down 2% year-over-year in both constant currency and on an as-reported basis.
+  - ASRPC continues to be driven by several offsetting factors, a positive impact from an increasing number of professional and enterprise customers adopting multiple hubs, offset by the headwind from the continued strong volume of lower ASP starter customers we've acquired over the last year.
+  - Gross retention held nicely in the high 80s and net revenue retention was stable at 102%.
+  - While we continue to see strong customer dollar retention and downgrade trends, customer upgrade rates remain challenged, similar to Q1.
+  - We expect this behavior to continue in the back half of the year with net revenue retention holding around current levels.
+  - We talked about a multi-point increase in our net revenue retention at month 3 from customers that are on the new model as a result of the fact that they're just purchasing what they need when they get started and they're upgrading in real time.
+  - And that gives us added confidence in that 6 to 8-point increase in net revenue retention for seat-based customers that we shared last quarter.
+  - Maybe I'm going to take a step back and maybe talk about net revenue retention in general.
+  - The -- just like as a reminder, net revenue retention for the quarter was flat at 102.
+  - And we saw really a consistent set of trends that we're influencing net revenue retention for Q2.
+  - The first is that we continue to see really strong gross retention in the high 80s.
+  - So net-net, we think net new ARR or net revenue retention is going to remain around 102 give or take a point in the back half of the year and that it's really an external environment improvement and the maturing of that seat-based model that's going to take a few more quarters before we would start seeing something trend up.
+  - And we see net revenue retention that at month 12 is 6 to 8 points higher than what we see under the legacy model.
+### 2024-09-30  url=https://ir.hubspot.com/static-files/24c4ffc8-3a8f-4b6e-b15c-10363ea9b0a5  chars=57697  hits=18
+  - Total customers grew to 238,000 customers globally, driven by 10,000 net customer additions in the quarter.
+  - Average subscription revenue per customer was $11,200, down 2% year-over-year in both constant currency and on an as-reported basis.
+  - As a result, we continue to see a headwind to ASRPC from more customers getting started at lower initial price points.
+  - More multi-hub and larger deals are oﬀsetting these lower ASPs, and ASRPC growth, excluding our starter tier, is in the mid single-digits.
+  - We continue to see healthy customer dollar retention rates in the high '80s in Q3.
+  - Net revenue retention held ﬂat sequentially, driven by continued improvements in downgrades and early positive momentum in seat upgrades, oﬀset by continued headwinds across our other upgrade motions.
+  - Kate, I was wondering -- you know, as you spoke about the NRR trends this quarter, you mentioned that there were some headwinds on other upgrade motions.
+  - It's, I would say, much the same as the last few quarters as it relates to net revenue retention.
+  - You know, I think the positive aspects of net revenue retention remain a really strong foundation of customer dollar retention.
+  - You know, there's some strong foundation that we see in net revenue retention.
+  - You know, we talked -- and I've already talked about it on this call that customer dollar retention, you know, is really ﬁrm and strong in the high '80s.
+  - And so it's hard to say when that is going to change, but really that is going to -- that is an ingredient required for us to really see net revenue retention expand from here.
+  - That should be a multiyear tailwind to us and should help us drive higher net revenue retention over time.
+  - And part of that is -- what I'm thinking about is as we get into it, ASRPC is being impacted by growth of lower-end seats.
+  - As you anniversary the pricing model changes, does that continue on, that ASRPC will grow -- will have a negative growth rate, or do you anniversary it and all the innovation can ﬂow through so that we could think about ASRPC perhaps beginning to growth -- to grow next year?
+  - I know there's sort of a lot of moving pieces in the growth equation and the ASRPC equation.
+  - And the assumption was that we would see higher net revenue retention from those customers.
+  - And so we have seen in those early cohorts that the, you know, customers who join on the seats model have higher upgrade rates and are upgrading and adding seats, you know, and have a higher net revenue retention.
+### 2024-12-31  url=https://ir.hubspot.com/static-files/69db7b03-79a2-4a05-88ff-3c085107a3be  chars=51730  hits=13
+  - Our customer base expanded to 248,000 customers globally, with over 9,800 net customer additions in the quarter.
+  - Finally, retention was a consistent theme in 2024.
+  - Our focused efforts across product and customer success teams led to increased usage, fewer downgrades, and reduced churn.
+  - We added over 9,800 net new customers in Q4, ending the year with a total of nearly 248,000 customers growing 21% year-over-year.
+  - Average subscription revenue per customer was $11,300 in Q4, down 1% year-over-year in constant currency and roughly flat on an as reported basis.
+  - Q4 customer dollar retention remained healthy in the high 80s, and net revenue retention increased 2 points sequentially to 104%, reflecting the continued momentum in seat expansion from customers on the new seat- based pricing model.
+  - While we are encouraged by the improvements we saw in Q4, we expect to see a seasonal downtick in net revenue retention in Q1.
+  - For the full year 2025, we expect net revenue retention to be up a couple of points year-over-year, largely from the pricing model change we made in early 2024.
+  - You have been pretty clear that downgrades and churn has stabilised here.
+  - Net revenue retention, as you know, was up 2 points sequentially to 104.
+  - But as I shared in the prepared remarks, the biggest driver of that improvement in net revenue retention was from the impact of seat upgrades, largely associated with the new seat-based pricing model that we launched earlier in the year.
+  - Other than the seats based pricing model, you are right, what flows into net revenue retention is net upgrades and downgrades.
+  - Then what will result is that ASRPC should stabilize in the near term and then we would expect something 10 HubSpot Q4 2024 Results Wednesday, 12th February 2025 that looks more like a low single-digit growth in ASRPC as we move into the back half of the year.
+### 2023-03-31  url=https://ir.hubspot.com/static-files/ac61d3bd-3df2-4121-9fd4-8035e92b4db2  chars=57482  hits=16
+  - Total customers grew by 23% to over 177,000 customers globally, fueled by net customer additions of over 9,900 in the quarter.
+  - On the lower end, we saw a significant uptick in our net customer additions.
+  - We added over 9,900 net new customers in the quarter, bringing our total customer count to over 177,000, up 23% year-over-year.
+  - Average subscription revenue per customer grew 6% year-over-year in constant currency and 3% on an as-reported basis to $11,400.
+  - Our ASRPC growth was driven by continued multi-hub adoption by our professional and enterprise customers, offset by the large volume of starter customers we added at the low end of our bimodal strategy.
+  - Gross retention remained healthy in the high 80s for the quarter.
+  - Net revenue retention was 104%, down 3 points sequentially, driven by further customer optimization of HubSpot spend as well as slower expansion across seats, contact tiers and portals.
+  - First Quarter 2023 Earnings we expect pressure on net revenue retention in the near term to persist, we continue to believe we can maintain net revenue retention above 100%.
+  - Customer dollar retention, we continue to see general stability in customer dollar retention in the high 80s.
+  - We expect that gross retention is going to hang in, in that zone for the rest of 2023.
+  - On the net revenue retention side, you are right, we did see a step down of 3 points from Q4 into Q1.
+  - And that in combination with the solid gross retention really in that high 80s is what gives us confidence that we can retain net revenue retention above [100] for 2023.
+  - Now we still believe that [110] is the right benchmark for us in terms of net revenue retention over the long term, but that's going to require a more normal macro environment.
+  - There's really 2 things happening in ASRPC, right?
+  - If we just look at professional and enterprise, ASRPC continued to be up double digits in constant currency in Q1.
+  - And it's the headwind from the volume of starter customers that is moving the ASRPC from that sort of double-digit level to 6% in constant currency.
+### 2023-06-30  url=https://ir.hubspot.com/static-files/1da7338e-de9a-41f7-9eff-7339876d1862  chars=60060  hits=22
+  - Total customers grew by 23% to over 184,000 globally, fueled by over 7,600 net customer additions in the quarter.
+  - We added over 7,600 net new customers in the quarter, bringing our total customer count to over 184,000, up 23% year-over-year.
+  - Average subscription revenue per customer grew 3% year-over-year in constant currency and 2% on an as-reported basis to $11,400.
+  - Our ASRPC growth was driven by continued multi-hub adoption by our Professional and Enterprise customers, offset by the large volume of starter customers we added at the low end of our bimodal strategy over the last few quarters.
+  - Gross retention remained healthy in the high 80s for the quarter.
+  - Net revenue retention was 103%, down 1 point sequentially, driven by continued spend optimization by our customers across seats, additions, contact tiers and portals.
+  - While we expect pressure on net revenue retention in the near term to persist, we continue to see strong gross retention and believe we can maintain net revenue retention above 100%.
+  - Look, I think you're asking about the free sign-ups because you saw a sequential drop in our net customer additions.
+  - It seems like the deceleration in NRR is slowing.
+  - So if you look at NRR, on kind of a month-over-month basis, did it start to improve at all in the back half of the quarter, like in June?
+  - Net revenue retention, you're right on the quarterly math.
+  - For the quarter, net revenue retention was 103%, which was down 1%.
+  - I don't think we're going to comment on monthly trends here, but I will make a couple of comments on net revenue retention.
+  - The first, I guess maybe I'll just start with the good news, which is our customer dollar retention, which we refer to as gross retention externally, remains steady in the high 80s which provides a really nice foundation for us around net revenue retention overall.
+  - What I will say is that we feel good about our ability to retain the customer dollar retention at that high 80s level, and we feel good about our ability to retain net revenue retention above 100%.
+  - Or is that something that you're seeing as far as your individual NRR being affected?
+  - Michael Turits KeyBanc Capital Markets Inc., Research Division Interesting discussion around NRR.
+  - The ASRPC is obviously the other side of the coin to net customer additions.
+  - I think there's a little bit of a difference across the 2 metrics in the sense that ASRPC is a little bit more of a lagging metric as it reflects -- because revenue is the numerator, it reflects the activity that we've seen over the last 4 quarters.
+  - What you did see with ASRPC is it expanded up in the low single digits, which is like what we expected and what we shared with you last quarter.
+  - FQ2 2023 EARNINGS CALL AUG 02, 2023 Now as far as the ASRPC outlook, we think it's going to sort of hang in and around these like low single digits for the next couple of quarters.
+  - But you are right, if we stripped out starter, we would see an ASRPC that is expanding at a higher rate.
+### 2023-09-30  url=https://ir.hubspot.com/static-files/d549b298-070d-42be-9b61-0d59ecb76b9b  chars=61537  hits=14
+  - Total customers grew by 22% year-over-year to over 194,000 customers globally, driven by over 9,100 net customer additions in the quarter.
+  - In the lower end of our segments, we saw strength in net customer additions driven by free sign-ups and growth optimization plays in our starter addition.
+  - We added 9,100 net new customers in the quarter, bringing our total customer count to over 194,000, up 22% year-over-year.
+  - Average subscription revenue per customer grew 1% year-over-year in constant currency and 3% on an as-reported basis to $11,500.
+  - Our ASRPC growth was driven by continued multi-hub adoption by our professional and enterprise customers, offset by the large volume of starter customers we added at the low end of our bimodal strategy over the last few quarters.
+  - Gross retention remained healthy in the high 80s for the quarter, and net revenue retention was up slightly quarter-over-quarter.
+  - Nevertheless, we remain confident that we can maintain net revenue retention above 100%.
+  - I think the increase in NRR quarter-over-quarter is really encouraging.
+  - The drivers of net revenue retention were very much the same ones that we talked about at Analyst Day and frankly, that we've been talking about for the last sort of 4 to 6 quarters here.
+  - The highlight continues to be customer dollar retention.
+  - Customer dollar retention is holding nicely in the high 80s.
+  - We typically see a little seasonal step-up in customer dollar retention in Q3.
+  - Nothing to report in terms of a change in the net revenue retention trajectory in Q4.
+  - And I just want to clarify, we talked about net revenue retention being up slightly sequentially, not Net New ARR.
+### 2023-12-31  url=https://ir.hubspot.com/static-files/55c10705-853b-4fa2-a934-86b61c6aec64  chars=61520  hits=15
+  - Total customers grew 23% to over 205,000 customers globally, driven by nearly 11,000 net customer additions in the quarter, a new record for us.
+  - We added nearly 11,000 net new customers in the quarter, bringing our total customer count to over 205,000 growing 23% year-over-year and surpassing a notable milestone of 200,000 customers.
+  - Average subscription revenue per customer was nearly $11,400, growing 1% on an as-reported basis and declining 1% year-over-year in constant currency.
+  - Our strong growth in our lower ASP starter customers more than offset the positive impact to ASRPC of the steady progress in our multi-hub adoption upmarket.
+  - Our customer count and ASRPC metrics exclude the impact of the Clearbit acquisition in Q4.
+  - Gross retention held steady in the high 80s in Q4, and net revenue retention was comfortably above 100 and flat sequentially.
+  - We expect similar trends to continue in the short term, with net revenue retention likely staying in and around the current range in 2024.
+  - We believe that our continued success at the low end coupled with the lower barrier to entry in our new pricing model will allow us to maintain quarterly net customer additions around 10,000 in 2024.
+  - This will result in ASRPC growth that is down in the low single digits for the year.
+  - But just curious on when we could see the big upgrade opportunity and have that start to benefit ASRPC growth.
+  - Starter upgrades, if you sort of look at the impact that they've had for us represent probably a couple of points of net revenue retention for us.
+  - Bradley Hartwell Sills BofA Securities, Research Division I wanted to ask a question on just the model here and growth drivers here between customer count and ASRPC.
+  - Could we see a more balanced dispersion between customer count and ASRPC over time?
+  - In terms of the net adds in ASRPC, I would just say, Brad, over the time that I've been here, we have consistently gone through waves where we see outsized growth on net customer additions, followed by periods where we see outsized growth in the expansion of existing Copyright © 2024 S&P Global Market Intelligence, a division of S&P Global Inc.
+  - Over time, that will drive an expansion motion that can become a tailwind to ASRPC.
+### 2022-03-31  url=https://ir.hubspot.com/static-files/78a2ab8a-40f4-499c-a580-336e1f3d6ae6  chars=68501  hits=14
+  - – First Quarter 2022 Earnings Conference Call, May 5, 2022 We added 8,200 net new customers in the quarter, bringing our total customer count to over 143,000, up 26% year-over-year.
+  - Average subscription revenue per customer grew 12% year-over-year to just over $11,000, driven primarily by continued multi-hub adoption and strength in our enterprise tier.
+  - First, we recently welcomed Rob Giglio as HubSpot’s new Chief Customer Officer.
+  - What happens there is you have a bit of a lower gross retention in the third month and a bit of more up-sell opportunity, so a bit of a higher net revenue retention as you finish the quarter, and that is very much what we saw in Q1.
+  - One, first, continuing on the starter motion, the starter package adds, how do we think this year whether or not we’ll see that similar impact on ASRPC, that headwind that we saw last time around and what eventually ended up being higher churn?
+  - Actually, one of the things that I liked a lot about the KPIs this quarter was the balance across the uptick in net additions and the increase in ASRPC that we see within the quarter.
+  - Historically, what I have said is that we’re comfortable in and around, call it 7,000-plus in quarterly net adds, and that this year we are focused on ASRPC growth that’s in the low-double-digits, and I continue to remain comfortable at those levels.
+  - You are right, the net revenue retention target that we shared at Analyst Day last fall was 110-plus, and we were, again, trending nicely above 110 in Q1, with very much the same drivers of that retention strength, strong fundamental gross retention, and then, really, the upgrade drivers being seat expansion, cross-sell and addition upgrades.
+  - I just wanted to ask a little bit on the average subscription revenue per customer.
+  - I think I would call out two main drivers of the ASRPC growth.
+  - Those two things are really the primary catalysts for that growth in ASRPC.
+  - When our partners get engaged with customers, customer dollar retention improves, revenue retention improves, and the multi-hub adoption improves, and so it’s a win for customers, it’s a win for our partners, and, therefore, it’s a win for HubSpot.
+  - Kate, earlier, you spoke about comfort with ASRPC growth remaining in the low-double-digits, so could you maybe just talk about what’s giving you comfort with the durability of this metric, just given some of the earlier comments you made with starter being strong in net adds this past quarter, and just as the comps for this metric get tougher as we go throughout the year; and maybe as a second part to this question, I would imagine the mix of starter versus some of the premium tiers has a role there, so curious how you’re thinking about that mix evolving throughout the year.
+  - That is a natural tailwind to ASRPC and provides a nice balance to any incremental uptick in that starter tier.
+### 2022-06-30  url=https://ir.hubspot.com/static-files/cc036dae-a770-41a7-b5a6-c777d5f18565  chars=58217  hits=13
+  - We added approximately 7100 net new customers in the quarter, bringing our total customer count to over 150,000, up 25% year-over-year.
+  - Average subscription revenue per customer grew 14% year-over-year in constant currency, and 10% on an as reported basis to $11,200.
+  - We saw healthy net revenue retention rates in Q2 on a continued strong foundation and customer dollar retention and nice cross-sell and upsell activity.
+  - As you know, we think about retention in two ways.
+  - We have a gross Kate Bueker retention that is the base of what we then ultimately have as net revenue retention which happened after the net upsell.
+  - Net retention in our quarter was comfortably about that 110 target that we've been talking about, despite really the more difficult environment that we saw towards the end of the quarter.
+  - I think the good news there is that underneath that, the gross retention remained really solid in the high 80s, which is the range that we've been talking about for a year or two now.
+  - In the back half of the year, it’s a good question, I would expect that net revenue retention will hang in there, I would call it around 110 for Q3 and Q4.
+  - The growth equation has benefited from both strong Brent Bracelin new customer add and strong ASRPC growth over the last couple of years.
+  - As you think about entering a new period here where customer growth starts to slow just on these lengthening sales cycles, can you continue to drive ASRPC growth higher IF?
+  - We added 7,000-plus new customers and we were able to grow double digits, both in constant currency and on an as reported basis, our ASRPC.
+  - And ASRPC growth that looks closer to the 10% end of the double digit in constant currency.
+  - And then, how would that flow into both the ASRPC and/or revenues, more broadly?
+### 2022-09-30  url=https://ir.hubspot.com/static-files/65929f47-1d0b-4d37-9568-b9478182559f  chars=61178  hits=16
+  - We added over 8,000 net new customers in the quarter, growing our customer base to nearly 160,000 globally, representing 24% growth year over year.
+  - We’re executing on our bimodal strategy with strength in both net customer additions at the lower end and momentum among larger customers driving double-digit AFRPC growth.
+  - Issue 1.0 03/11/2022 0800 138 2636 | conferencingservice@netroadshow.com | www.netroadshow.com Transcript HubSpot Q322 Earnings Call 0800 138 2636 conferencingservice@netroadshow.com www.netroadshow.com Wednesday, 02 November 2022 We added over 8,000 net new customers in the quarter, bringing our total customer count to nearly 160,000, up 24% year over year.
+  - Our subscription revenue per customer grew 12% year over year in constant currency and 7% on an as reported basis to $11,200.
+  - Net revenue retention was 109% in Q3, down quarter over quarter as a result of slower net upgrades, particularly in the marketing contact and fee expansion motion.
+  - And it’s really the combination of these three actions that we believe drove the increase in net customer additions quarter over quarter.
+  - One is the net customer additions, the other is RPC, and so when you see really strong quarters like this one in terms of net customer adds, particularly at starter, what you’re going to see on the other side is a little less strength in the ASRPC growth and as a result what I would encourage you to see in a Q4 is that ASRPC will likely be more like 10% in constant currency.
+  - I guess I want to understand, given the commentary on the incremental macro and demand environment, which doesn’t seem to be denting gross retention today, I guess how do we think about your assumptions for growth retention for Q4 and also net revenue retention, that 109?
+  - Net revenue retention fell to 109 and that was as a result of really lower net upgrade motions from that growth retention.
+  - We talked again about it at Analyst Day, that we thought we would see pressure on that net revenue retention in the near term, really as a result of macro environment factors, the difficulty that we’re seeing there.
+  - And so I would expect that you would see Q4 net revenue retention continue to be pressured for all the same reasons that we are seeing in Q3.
+  - I think the good news in all this is that we have seen the customer dollar retention really stick in the high 80s into Q3 and again into October.
+  - Over the long term, we still feel good about 110 plus but, to your question, in Q4 we think net revenue retention will continue to be pressured.
+  - I just wanted to take a step back and there are two key metrics that we tend to focus on, just based on disclosure, the net new customers and the ASRPC number.
+  - In truth, the trend that we’re seeing this quarter in the KPIs are a continuation of some of the trends that we’ve been seeing for a while, particularly on ASRPC.
+  - Our strength in installed base selling is very much aligned with the platform value that you are hearing from Yamini, at that professional and enterprise, and that is what is enabling us to continue to grow ASRPC, even with the larger customer adds at the low end.
+### 2022-12-31  url=https://ir.hubspot.com/static-files/069e93b2-9311-49be-ac42-b4fb3fac6d16  chars=53613  hits=23
+  - Total customers grew 24% to over 167,000 globally.
+  - These initiatives drove results, and we added over 30,000 net new customers last year with the majority landing on the starter CRM suite and expanding beyond.
+  - We added over 8,400 net new customers in the quarter, bringing our total customer count to 167,000, up 24% year-over-year.
+  - Average subscription revenue per customer grew 9% year-over-year in constant currency and 3% on an as-reported basis to $11,200.
+  - Net revenue retention was 107% in Q4, down 2 points sequentially, driven by continued customer optimization of HubSpot spend.
+  - As I've mentioned in the last few quarters, we continue to expect net revenue retention to remain pressured as a result of the challenging macro environment.
+  - I mean just maybe start with the facts, which is I shared in the prepared remarks that our net revenue retention in the fourth quarter was 107, which was down a little bit from Q3 but really very much in line with the expectations that we shared in Q3.
+  - And I think you know, there's really 2 big components of net revenue retention.
+  - We actually think that net revenue retention is likely to tick down again in Q1.
+  - But we feel really good about our ability to hold net revenue retention above 100.
+  - Over the longer term, we continue to believe that we can deliver net revenue retention of 110 in any healthier macro environment.
+  - I guess, if we think about the shape of the growth curve for '23 versus '22 from the standpoint of customer adds versus ASRPC, how has it changed given some of the momentum upmarket that you're seeing?
+  - And then I guess, just to clarify the comment on net revenue retention, expect to keep it over 100 in the short term but return to potentially 110, how -- what's -- meaning when does that trough?
+  - And as we start to see that like solidify and recover, I think that's when you'll start to see net revenue retention recover.
+  - I will then try to address your KPI question around ASRPC and net adds.
+  - Now like -- as you know, there's push and pull across ASRPC and net customer adds when it's being fueled by that low end of our bimodal.
+  - And what you saw in Q4 is after a period of real strength at the enterprise that drove ASRPC up in the double digits in constant currency pretty consistently, we dipped below 10% in ASRPC growth.
+  - And we expect that ASRPC growth in 2023 is going to look more like low to mid-single digits.
+  - To the extent that you are more focused on adds as opposed to ASRPC as a driver, how does that impact the balancing act with margin expansion to the extent that you should be getting a lot of easy -- relatively easy leverage out of ASRPC growth, arguably less so out of cost of adds?
+  - I guess, maybe I'll just start by answering your foundational comment, which is like focusing on adds versus focusing on ASRPC.
+  - Like our goal is consistently to drive top line growth in ARR over time, not to drive growth in one or the other of ASRPC or new customer adds.
+  - And when you see us consistently investing in that bimodal strategy, there's going to naturally be some periods of time where we have more expansion in ASRPC and more expansion in other times in net customer adds.
+  - And all of these are the input engines that then result in our net adds as well as ASRPC.
+### 2021-03-31  url=https://ir.hubspot.com/static-files/510b812b-a5aa-41a3-a071-4796043ad0da  chars=68359  hits=30
+  - FQ1 2021 EARNINGS CALL | MAY 05, 2021 Call Participants EXECUTIVES Charles MacGlashing Corporate Treasure & Senior Director of IR Dharmesh Shah Co-Founder, CTO & Director Kathryn Bueker CFO & Treasurer Yamini Rangan Chief Customer Officer ANALYSTS Alex Zukin Alexander Henderson Needham & Company, LLC, Research Division Andrew Michael Sherman Cowen and Company, LLC, Research Division Hoi-Fung Wong Guggenheim Securities, LLC, Research Division Jeffrey Parker Lane Stifel, Nicolaus & Company, Incorporated, Research Division Mark Ronald Murphy JPMorgan Chase & Co, Research Division Michael Turits KeyBanc Capital Markets Inc., Research Division Michael H.
+  - With me on the call this afternoon is Dharmesh Shah, our Co-Founder and Chief Technology Officer; Yamini Rangan, our Chief Customer Officer; and Kate Bueker, our Chief Financial Officer.
+  - Yamini Rangan Chief Customer Officer Thanks so much, Dharmesh.
+  - Q1 revenue retention set another all-time high, driven by record customer dollar retention and particular strength in addition upgrade and seat expansion activities.
+  - Average subscription revenue per customer of nearly $9,900 was up 1 point sequentially, but down 1 point year-over-year.
+  - Yamini Rangan Chief Customer Officer Yes.
+  - Yamini Rangan Chief Customer Officer Yes, yes, I completely agree with you, Dharmesh.
+  - And yet, ASRPC increased again quarter-over-quarter.
+  - We were certainly very happy with the 9,900 net customer additions in the quarter.
+  - particularly combined with another quarter of sequential growth of ASRPC.
+  - We also both highlighted another record retention quarter in Q1, which certainly indicates a strong amount of upsell, which is another tailwind that we're seeing to ASRPC.
+  - Yamini Rangan Chief Customer Officer Yes.
+  - Customer dollar retention was, again, really the key foundation to the overall strength for retention in the quarter.
+  - Last year, we saw a dip in customer dollar retention that started in March; again, occurred in Q2.
+  - And then in the back half of the year, what we saw was a really pronounced pickup to customer dollar retention.
+  - And then on top of the customer dollar retention, we are seeing really strong install base selling across really a diverse set of drivers.
+  - Going back to ASRPC.
+  - Yamini Rangan Chief Customer Officer Yes.
+  - Yamini Rangan Chief Customer Officer Thanks, DJ.
+  - Yamini Rangan Chief Customer Officer Yes, Brad, thanks a lot for that question.
+  - Yamini Rangan Chief Customer Officer Copyright © 2021 S&P Global Market Intelligence, a division of S&P Global Inc.
+  - Yamini Rangan Chief Customer Officer Yes.
+  - We have seen very strong customer dollar retention, which is the primary indicator of whether customers are really staying with HubSpot for a longer period of time.
+  - Q1 was yet another quarter where we had a record customer dollar retention.
+  - Yamini Rangan Chief Customer Officer And yes, Michael, in terms of your question around the investments in sales productivity.
+  - Yamini Rangan Chief Customer Officer Yes.
+  - Yamini Rangan Chief Customer Officer Yes.
+  - Yamini Rangan Chief Customer Officer Yes, thanks a lot for the question.
+  - At this time, I will hand it back to Yamini Rangan, Chief Customer Officer, for any last comment.
+  - Yamini Rangan Chief Customer Officer Well, thanks, everyone, for joining us on the call.
+### 2021-06-30  url=https://ir.hubspot.com/static-files/48d96ca5-803d-4bf5-be99-f2bc987df4d1  chars=89466  hits=40
+  - Yamini Rangan Chief Customer Officer, HubSpot, Inc.
+  - With me on the call this afternoon is Brian Halligan, our Co-Founder and newly-named Executive Chairman; Dharmesh Shah, our Co-Founder and CTO; Yamini Rangan, our Chief Customer Officer and newly-named CEO; and Kate Bueker, our Chief Financial Officer.
+  - Now, it's my pleasure to turn over the call to HubSpot's Chief Customer Officer, soon to be Chief Executive Officer, Yamini Rangan.
+  - Yamini Rangan Chief Customer Officer, HubSpot, Inc.
+  - Revenue retention continued to be very strong in the quarter, once again benefiting from healthy customer dollar retention levels.
+  - In addition, our net revenue retention continued to benefit from a diverse set of upgrade drivers with particular strength from addition upgrades, cross-sell activity and seat expansions.
+  - Average subscription revenue per customer grew 8% year-over-year to approximately $10,200, as we saw a positive mix shift toward our Professional and Enterprise tiers, coupled with strong installed base selling in the quarter.
+  - As a result, we anticipate second half net customer additions to sustain around these levels as we continue to compare against the robust Starter Growth Suite customer additions from 2020.
+  - And we expect high single digits year-over-year growth in ASRPC in Q3 and Q4.
+  - Yamini Rangan Chief Customer Officer, HubSpot, Inc.
+  - Yamini Rangan Chief Customer Officer, HubSpot, Inc.
+  - Yamini Rangan Chief Customer Officer, HubSpot, Inc.
+  - Yamini Rangan Chief Customer Officer, HubSpot, Inc.
+  - Yamini Rangan Chief Customer Officer, HubSpot, Inc.
+  - I think that it's sort of interesting to see where we had a really strong quarter, and that will tell you where you're seeing the real drivers of the ASRPC growth.
+  - Yamini Rangan Chief Customer Officer, HubSpot, Inc.
+  - And then the follow-up on net revenue retention, I know you guys don't really give it every quarter, but just maybe qualitatively directionally, how did it do relative to the really outstanding results you guys put up in Q1?
+  - We saw another really strong quarter of both customer dollar retention and net revenue retention.
+  - The story that we would tell you about retention in Q2 is basically the same story that I told you about retention in Q1.
+  - It starts with that foundation of customer dollar retention, where we've seen like really healthy trends there since the back half of 2020.
+  - And then again, similar to last quarter, there were a real diversity in terms of the upsell motions that are really driving the positive net revenue retention.
+  - Yamini Rangan Chief Customer Officer, HubSpot, Inc.
+  - (HUBS) Q2 2021 Earnings Call Yamini Rangan Chief Customer Officer, HubSpot, Inc.
+  - We'll probably talk in a lot more detail around retention in general at the upcoming Analyst Day, but I would give you maybe a couple of points to take away.
+  - Customer dollar retention, which is not the same as logo retention, but is sort of the baseline of how we think about it internally, is very strong and showed specific improvements through the back half of 2020 and stayed at that new elevated levels for the first and second quarter of this year.
+  - Yamini Rangan Chief Customer Officer, HubSpot, Inc.
+  - Yamini Rangan Chief Customer Officer, HubSpot, Inc.
+  - Yamini Rangan Chief Customer Officer, HubSpot, Inc.
+  - You've done a tremendous job in the last few years of really making the platform applicable to customers of all sizes with the Starter and Enterprise editions of all your tools.
+  - Yamini Rangan Chief Customer Officer, HubSpot, Inc.
+  - Yamini Rangan Chief Customer Officer, HubSpot, Inc.
+  - There are in the [ph] last quarter-over-quarter (00:57:11) variability in the KPI metrics in particular the customer additions and the ASRPC.
+  - And as a result what you're seeing is that ASRPC is up nicely year-over-year.
+  - And frankly, if you strip out the Starter and looked at ASRPC it's like up even more.
+  - And with that would come an ASRPC growth in the high single digits.
+  - We've been trained here over the last four years not to think of ASRPC as a driver to growth.
+  - My question is, are we entering a new period where we could see both strong new customer additions and this revenue expansion, ASRPC expansion as an incremental lever to growth?
+  - I guess what I would tell you is, and we've been talking about this over the last three quarters, is that we have seen really nice customer additions and quarter-over-quarter expansion of ASRPC.
+  - What I'm going to tell you is that we expect that we will continue to see variability quarter in and quarter out of ASRPC and new customer adds.
+  - Yamini Rangan Chief Customer Officer, HubSpot, Inc.
+### 2021-09-30  url=https://ir.hubspot.com/static-files/a088ea4c-7498-4480-bd17-b50ec6adb55f  chars=91583  hits=21
+  - We saw continued strength in revenue retention in Q3, trending nicely above our new target level of 110%, with healthy customer dollar retention continuing to be a big driver of our overall strong retention performance.
+  - Net revenue retention also continues to benefit from multiple upgrade drivers, including strong cross-sell activity and seat expansions.
+  - Average subscription revenue per customer grew 9% year-over-year to $10,500 as we saw a continued positive mix shift towards our professional and enterprise tiers, along with strong installed base selling.
+  - As we've discussed over the last couple of quarters, we expect these trends to continue into Q4 with net customer additions of about 7,000 and high single-digit year-over-year growth in ASRPC.
+  - I think the good news is that our KPIs of customer additions and ASRPC kind of came in exactly where we told you that they were going to.
+  - We did see that nice pickup in ASRPC, really in that high single-digit range.
+  - And again that positive momentum in ASRPC is a mix-driven calculation, the customer mix is moving towards that Pro and Enterprise.
+  - And both of those things are like key drivers of ASRPC growth.
+  - With the kind of growth you're seeing there, net revenue retention has been accelerating now for several quarters.
+  - There is also a growing trend towards multi-hub as well as suite adoption, the combination of all three are kind of what you see as the results in terms of ASRPC growth.
+  - One of the bullish takeaways for me at the Analyst Day was the net revenue retention above 110%.
+  - I'm just curious if there's any read-through from the NRR that we should be looking at in terms of the revenue per customer growth?
+  - I think that you are right at Analyst Day, we shared a new target level for net revenue retention at or above 110%.
+  - The first of those drivers was really strong customer dollar retention.
+  - And what we said is about half of the impact on total net revenue retention was associated with improvements on customer dollar retention.
+  - (HUBS) Q3 2021 Earnings Call Corrected Transcript 03-Nov-2021 The other piece of that is that our upgrades are improving, and we have a diverse set of upgrade drivers that are helping to increase net revenue retention that sort of second half, those drivers will also help drive ASRPC growth, right?
+  - So it's not that retention is driving.
+  - It's the same core adoption of a greater portion of the platform that is driving both the net revenue retention and higher ASRPC.
+  - And when partners get engaged, we see high customer dollar retention as well as revenue retention.
+  - And maybe directionally, can you give us a sense for with these larger customers, what sort of impact that tends to have on your net dollar retention?
+  - And so, the results of our segmentation strategy, is what is reflected both in terms of customer dollar retention as well as revenue retention.
+### 2021-12-31  url=https://ir.hubspot.com/static-files/5fb5006c-6fcf-48be-b068-724b61ccda3d  chars=67336  hits=18
+  - So, their Marketing and Sales Teams consolidated all of their work on HubSpot and saw a 25% increase in traffic, a 30% increase in contract value, and a 75% decrease in customer churn rate.
+  - We saw net revenue retention rates that trended nicely above 110% for both Q4 and the full year.
+  - Customer dollar retention continued to be an important foundation for our overall strong retention performance this quarter.
+  - Net revenue retention continued to benefit from multiple upgrade drivers, with particular strength in cross-sell activity in Q4.
+  - We added 7,300 net new customers in the quarter, bringing our total customer count to 135,000, up 30% year-over-year.
+  - Average subscription revenue per customer grew 11% year-over-year to $10,875, as we saw a continued positive mix shift towards our professional and enterprise tiers, along with strong install base selling.
+  - I think that, as we’ve talked about retention over the last couple of quarters, I think the good news is that it’s coming—the increase in retention is coming from a lot of different places.
+  - We always start with sort of the foundation of customer dollar retention stepping up, but when we talk about the difference in customer dollar retention and net revenue retention, what I say consistently is that that upgrade motion is being driven by a variety of factors, right?
+  - Do you feel like that is stable, or what the trends are for it, and from a—you commented on gross dollar churn, but on a customer churn basis, are we through that churn of the 2020 starter customers and is customer churn starting to stabilize?
+  - – Fourth Quarter and Full Year 2021 Earnings Conference Call, February 10, 2022 balance there is, obviously, ASRPC.
+  - We feel now comfortable that we think ASRPC can grow in that low-double-digits in 2022.
+  - I wanted to go back to average subscription revenue per customer.
+  - Kate, can you please unpack the subscription dollar retention rate in the quarter?
+  - We look at retention internally in two different ways.
+  - We look at our gross retention and we call it customer dollar retention, and that has, over the last 12 to 18 months, moved up pretty meaningfully.
+  - The other thing that is benefiting our customer dollar retention is that we’re signing longer contracts with our customers, and that sort of just helps with the overall retention.
+  - What we’ve said, as a target in mind, is 110% ten plus for net revenue retention.
+  - Having now lapped that for a couple of quarters, what we’re seeing is a bit more of a balance, right, in terms of the composition of the new customer adds across the starter tier and with the professional and enterprise, and that mix is actually one of the drivers of the increase in ASRPC that we’re seeing.
+### 2020-03-31  url=https://ir.hubspot.com/static-files/ae5a7f8e-a26a-4b1a-99dd-66d534491273  chars=67729  hits=8
+  - Total customers grew 30% year-over-year, surpassing 78,000, while multi-product adoption continued to grow nicely, representing nearly 32,000 customers.
+  - Average subscription revenue per customer in Q1 was $10,018, up slightly both sequentially and year-over-year.
+  - To give you some additional color, we saw our net revenue retention rate fall from over 100% through the first two months of the year to the low 90s in March, with the majority of the decline coming from customer downgrades versus cancellations.
+  - As you would expect, we saw a larger uptick in churn from customers in our one to 25 employee segment, relative to our mid-market customers.
+  - Our multi-product customer total ticked up again this quarter.
+  - We talked about in the past the core retention statistics for multi-product customers tend to be a little bit better than for our single-product customers, and we have seen that as it relates to the churn characteristic continuing in the last couple of months.
+  - If you, again, sort of take a step back and look at retention in that first period of time that Brian talked about, late in March, what we saw really was an increase in both cancellations and downgrades over that period.
+  - I think, with that, I’d just caution us to look at the ASRPC and think about what’s going to happen there.
+### 2020-06-30  url=https://ir.hubspot.com/static-files/64b07cca-f2bd-49b4-a914-932f5ada5b73  chars=73179  hits=11
+  - Total customers grew 34% year-over-year, surpassing 86,000, while multi-product adoption continued to grow nicely, representing over 38,000 customers.
+  - Net customer additions exceeded 7,800 and set a Company record, driven by strong demand across our entire product portfolio, but particularly in our Starter Growth Suite.
+  - Average subscription revenue per customer of nearly $9,500 was down both sequentially and year-over-year, as a result of the strength we’ve seen at the low end of the portfolio, combined with elevated levels of customer downgrades.
+  - While we did, in fact, see pressure on our retention rates in Q2, we maintained a net revenue retention rate of 90%, with the majority of the decline continuing to come from customer downgrades.
+  - You can see that with lots of new Starter Suite customers in that 7,800 net new customers number.
+  - Kate, I think you called out some churn, which you had spoke to last quarter, so could you just give us a sense of magnitude there, just in terms of what you saw?
+  - Brian, I guess, just to start, clearly this is a very disruptive time for some of your customers and that’s causing headwinds in some cases and tailwinds in other cases, and you’ve clearly been proactive in working with them to ensure they’re getting guidance from HubSpot, and been effective in reducing churn and offering promotions on the Starter Suite.
+  - Then, Kate, on the customer downgrade comment, it sounds like you feel like you're kind of getting through the book of those conversations at this point in time, and I don't want to put more words in your mouth on that front, but does it feel like the amount of customers that are coming to you to talk about that is slowing, and that obviously helps in terms of visibility and, obviously, NRR (phon) going forward.
+  - I just wanted to ask a question, another question on net revenue retention trends.
+  - Just thinking about the future a little bit, fast forwarding into the future, thinking about how the discounts today, as those kind of normalize out, and the renewals—the annual discounts that you have, as those come up for renewal, is the right way to think about net revenue retention, will anniversarying of those discounts and normalization of the discounts act as a tailwind for net revenue retention trends to maybe boost it back up to over 100% in the future?
+  - Kate Bueker Yes, I mean, if I turn back the clock and talk about retention in a way that we were doing before the onset of COVID, I think that what you would remember is that we would say that we believe we can have net revenue retention at a hundred plus over the long term, and I think we still fundamentally believe that is true.
+### 2020-09-30  url=https://ir.hubspot.com/static-files/59d81663-6c7c-4f05-8759-57259d95c12b  chars=85744  hits=12
+  - Net customer additions were nearly 9,000 and set another company record, driven by broad strength across the business, although we continue to see notable growth in our starter Growth Suite customers.
+  - Average subscription revenue per customer of roughly $9,700 was up a few points sequentially, but down year- over-year as a result of the strength that we've seen at the low end of the portfolio.
+  - Total revenue retention was greater than 100% in Q3.
+  - And we knew for customers of that size, a major objection from existing customers who were graduating and new potential customers was, gosh, we've got this evolving business model, but we have to kind of jam our business model into your relatively fixed object model into your context, company deals that sort of rigid the way we structured it.
+  - But ASRPC also increased quarter-over-quarter.
+  - As far as ASRPC, some of the sequential uptick is going to be attributed exactly as you expected to a bit more in the professional and enterprise customer adds.
+  - A I would just finish, we talked about having – expecting that ASRPC was going to be under pressure for the next few quarters at least as the customer mix shifts to that starter tier.
+  - I know we've touched on this a little bit last quarter, but – is there anything – any update that you can give us on this COVID cohort of customers that are coming in on Starter in terms of upgrade rates, churn, landing point?
+  - (HUBS) Q3 2020 Earnings Call Corrected Transcript 05-Nov-2020 what's sort of the mix you're seeing in terms of existing customers that may have been using the add-on functionality to Marketing Hub initially, wanting to upgrade versus net new customers into the platform?
+  - We said – or I said in the prepared remarks that revenue retention was comfortably north of 100%.
+  - And I would particularly note that one point that we're excited about is actually the really strong retention that we're seeing on a customer-dollar retention basis.
+  - Brian, when you think about sort of just the opportunity with the Sales Hub, the Enterprise Sales Hub, I'd expect that the easier land is to sort of continue to grow with your customers that might have, historically, grown just sort of out of your technology versus going after sort of net new customers.
+### 2020-12-31  url=https://ir.hubspot.com/static-files/04fc3390-97c7-432a-ae3c-02c9323a5bbc  chars=97248  hits=9
+  - We saw strong demand across all of our hubs in Q4, resulting in a reacceleration in new business growth, along with record customer dollar and net revenue retention rates.
+  - Average subscription revenue per customer of nearly $9,800 was up slightly sequentially, but down a few points year-over-year.
+  - In terms of retention, I obviously shared in the prepared remarks that we had a record quarter for retention and what I like about that is, actually, there's just a lot of components that are all complementary in driving the retention in a positive direction.
+  - It starts with the fact that we had record customer dollar retention.
+  - I think you just kind of turned clock back a little bit, at the time of the IPO, we had sort of a net retention in the mid-90s%.
+  - So really, really strong net adds the last few quarters, but I think equally impressive is that ASRPC has been going up sequentially, right?
+  - And so it translated also into a quarter-over-quarter increase in ASRPC.
+  - Honestly, you're going to see some quarters where you have less customer adds, and they're going to be at the high end, and you're going to see bigger increases in ASRPC.
+  - You're going to see other quarters where you have a concentration of the customer additions at the low end and a little bit more pressure in ASRPC.

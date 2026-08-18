@@ -1,0 +1,10 @@
+# Core stack - locked by plan (no new tools)
+requests>=2.31
+pandas>=2.0
+numpy>=1.26
+duckdb>=1.0
+streamlit>=1.30
+plotly>=5.18
+
+# Dev/test
+pytest>=8.0

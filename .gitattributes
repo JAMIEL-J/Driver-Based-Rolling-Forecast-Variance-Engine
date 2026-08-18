@@ -1,0 +1,4 @@
+# Normalize line endings; keep SEC filing HTML as-is (no diff noise)
+* text=auto
+*.htm -text
+*.html -text
