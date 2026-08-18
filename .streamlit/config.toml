@@ -1,0 +1,9 @@
+# The app is locked to light mode: charts, tooltips and widgets are all
+# styled for the light palette. base="light" makes light the server default
+# for every browser, so no dark-mode styling is ever needed.
+[theme]
+base = "light"
+primaryColor = "#1e3a8a"
+
+[server]
+headless = true

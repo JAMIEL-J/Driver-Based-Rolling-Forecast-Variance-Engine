@@ -46,7 +46,8 @@ st.set_page_config(page_title="HubSpot Rolling Forecast & Variance Engine",
                    page_icon="📊", layout="wide")
 
 # ---------------------------------------------------------------- palette
-# Light-mode defaults; palette() returns theme-aware colors for charts.
+# The app is locked to the light theme (.streamlit/config.toml), so chart
+# colors are the light-mode palette, period. No theme-detection needed.
 ACCENT = "#1e3a8a"      # forecast / base
 POS = "#16a34a"         # favourable movement
 NEG = "#dc2626"         # unfavourable movement
@@ -55,12 +56,7 @@ GRID = "#e2e8f0"
 
 
 def palette() -> dict:
-    """Theme-aware chart colors (Streamlit light/dark)."""
-    if st.get_option("theme.base") == "dark":
-        return {"accent": "#60a5fa", "pos": "#4ade80", "neg": "#f87171",
-                "gray": "#94a3b8", "grid": "#334155", "text": "#f1f5f9",
-                "band": "#475569", "hover_bg": "#1e293b",
-                "hover_fg": "#f1f5f9"}
+    """Light-theme chart colors (the app is locked to light mode)."""
     return {"accent": ACCENT, "pos": POS, "neg": NEG, "gray": GRAY,
             "grid": GRID, "text": "#1e293b", "band": "#cbd5e1",
             "hover_bg": "white", "hover_fg": "#1e293b"}

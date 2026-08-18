@@ -28,8 +28,7 @@ every chart traces back to the original engine outputs.
 │   ├── phase2_rolling/            # Rolling forecast validation gates
 │   ├── phase3_drivers/            # Driver identity validation
 │   ├── phase4_variance/           # Decomposition + sensitivity checks
-│   ├── phase5_dashboard/          # Dashboard chart-source verification
-│   └── scratch/                   # One-off diagnostics (not part of the pipeline)
+│   └── phase5_dashboard/          # Dashboard chart-source verification
 ├── data/
 │   ├── raw/                       # Source data (SEC filings, PRs, transcripts)
 │   └── processed/                 # Engine outputs (DuckDB + CSVs)

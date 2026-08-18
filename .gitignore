@@ -10,7 +10,7 @@ venv/
 .idea/
 .vscode/
 .playwright-mcp/
-.streamlit/
+.streamlit/secrets.toml
 *.log
 
 # OS
