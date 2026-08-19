@@ -264,7 +264,7 @@ st.caption(f"Rolling forecast engine · {len(vantages)} forecast vantages · "
 st.caption("Project question: which revenue driver carries the highest "
            "forecast risk into 2026-Q3 → 2027-Q2? "
            "**Answer (noise-floor rules applied): ASRPC (price)** — "
-           "37/62 quarters above the pinned floor, mean abs \$24.5M/quarter "
+           r"37/62 quarters above the pinned floor, mean abs \$24.5M/quarter "
            "when signal; customer volume 1/62, services mix 0/62. "
            "Net income is an opex story, not a revenue story (directional "
            "only).")
@@ -517,7 +517,7 @@ with tabs[4]:
                "(rankable); n = quarters with a landed actual.")
 
 with st.expander("Method & gates — the discipline behind these numbers"):
-    st.markdown("""
+    st.markdown(r"""
 - **Driver identity (validated):** sub_rev = ASRPC × avg customers / 4000 —
   mean abs err 0.13%, max 0.54% (n=29).
 - **Noise floor (pinned 2026-08-18, before the variance analysis was
