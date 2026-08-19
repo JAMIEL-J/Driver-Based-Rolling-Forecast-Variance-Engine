@@ -258,8 +258,8 @@ decomp = load_decomp_df()
 pairs = pairs_with_actual(decomp)
 latest = pairs[-1]
 vantages = sorted(set(a for (a, _pe) in load_rolling_base_cached()))
-st.caption(f"Rolling forecast engine · {len(vantages)} forecast vantages · "
-           f"{len(pairs)} forecast-vs-actual pairs · data through {latest[1]}")
+st.caption(f"Rolling forecast engine · {len(vantages)} forecast dates · "
+           f"{len(pairs)} forecast-vs-actual comparisons · data through {latest[1]}")
 
 st.caption("Project question: which revenue driver carries the highest "
            "forecast risk into 2026-Q3 → 2027-Q2? "
@@ -298,19 +298,21 @@ with tabs[0]:
               f"{fmt_delta_dollar(act['asrpc'][pe] - fcast_vals.get('asrpc', 0))} vs forecast",
               help="Average subscription revenue per customer, annualized")
 
-    st.info(f"**Auto-narrative — forecast made {as_of} for {pe}:**\n\n"
+    st.info(f"**What happened — forecast made {as_of} vs actual {pe}:**\n\n"
             f"{narrative_for(as_of, pe).replace('$', '\\$')}")
 
     st.plotly_chart(revenue_waterfall(rows, f_rev, a_rev),
                     width="stretch", key="w_latest")
-    st.caption("How to read: start at Forecast — each driver bar moves the "
-               "total toward Actual (red = drag, green = boost). Values in "
-               "$M, from the decomposition of this pair.")
+    st.caption("How to read: start at the left bar (Forecast). Each colored "
+               "bar shows how much one driver moved revenue toward the "
+               "actual — green = helped, red = hurt. The right bar is the "
+               "actual revenue, in $M.")
 
     st.plotly_chart(ni_chart(rows), width="stretch", key="ni_latest")
-    st.caption("Directional only: bars show the sign and rough size of each "
-               "driver's effect on the net-income gap. Loss quarters show "
-               "only the two lines a tax split cannot be computed for.")
+    st.caption("Net income is shown for direction only — how much each "
+               "driver helped or hurt, not a precise split. In loss "
+               "quarters the tax effect cannot be separated, so only two "
+               "bars appear.")
 
 with tabs[1]:
     st.subheader("Forecast vs actual by period")
@@ -351,9 +353,9 @@ with tabs[1]:
     st.plotly_chart(style_fig(fig, 460,
                               f"{metric} — forecast vs actual ($K)"),
                     width="stretch", key="fv_chart")
-    st.caption("The forecast line is the base scenario of the chosen "
-               "vintage; dots are the actuals that landed; the dotted line "
-               "is history.")
+    st.caption("Blue line = the forecast made on the selected date. Green "
+               "dots = actual results that later landed. Dotted line = "
+               "history before the forecast.")
 
 with tabs[2]:
     st.subheader("Variance waterfall by driver")
@@ -366,16 +368,21 @@ with tabs[2]:
     f_rev = fcast_vals.get("revenue", 0.0)
     a_rev = act["revenue"].get(pe)
 
+    st.info(f"**What happened — forecast made {as_of} vs actual {pe}:**\n\n"
+            f"{narrative_for(as_of, pe).replace('$', '\\$')}")
+
     st.plotly_chart(revenue_waterfall(rows, f_rev, a_rev),
                     width="stretch", key="w_sel")
-    st.caption("How to read: start at Forecast — each driver bar moves the "
-               "total toward Actual (red = drag, green = boost). Values in "
-               "$M, from the decomposition of this pair.")
+    st.caption("How to read: start at the left bar (Forecast). Each colored "
+               "bar shows how much one driver moved revenue toward the "
+               "actual — green = helped, red = hurt. The right bar is the "
+               "actual revenue, in $M.")
 
     st.plotly_chart(ni_chart(rows), width="stretch", key="ni_sel")
-    st.caption("Directional only: bars show the sign and rough size of each "
-               "driver's effect on the net-income gap. Loss quarters show "
-               "only the two lines a tax split cannot be computed for.")
+    st.caption("Net income is shown for direction only — how much each "
+               "driver helped or hurt, not a precise split. In loss "
+               "quarters the tax effect cannot be separated, so only two "
+               "bars appear.")
 
     show = rows[["line", "driver", "contribution", "pct_of_forecast",
                  "floor", "status"]].copy()
@@ -386,9 +393,10 @@ with tabs[2]:
     show.columns = ["line", "driver", "contribution $M", "% of forecast",
                     "floor $M", "status"]
     st.dataframe(show, width="stretch", hide_index=True)
-    st.caption("status = signal: |contribution| ≥ pinned noise floor "
-               "(rankable); noise: reported, not ranked. Net income is "
-               "directional only.")
+    st.caption("signal = the driver's effect is bigger than the model's "
+               "own measured error rate, so it can be ranked. noise = too "
+               "small to trust, shown for information only. Net income is "
+               "direction only.")
 
 with tabs[3]:
     st.subheader("Scenario comparison — live forecast (2026-Q3 → 2027-Q2)")
@@ -432,10 +440,9 @@ with tabs[3]:
                                                    "<extra></extra>"))
     st.plotly_chart(style_fig(fig, 460, "Revenue by scenario ($K)"),
                     width="stretch", key="scen_chart")
-    st.caption("Base is the bold line; the gray fan brackets it under "
-               "net-add / ASRPC sensitivity; named scenarios are regime "
-               "stories with explicit driver assumptions (see the project "
-               "confirmation notes).")
+    st.caption("Bold blue line = base forecast. Thin gray lines = what-if "
+               "shifts in customer growth or pricing. Colored lines = "
+               "named scenarios (slowdown persists, reversion to trend).")
 
     st.subheader("Rolling behavior — 1Q-ahead revenue across vantages")
     roll = load_rolling()
@@ -476,9 +483,8 @@ with tabs[3]:
                               "1Q-ahead revenue forecast vs actual, every "
                               "vantage ($K)"),
                     width="stretch", key="roll_chart")
-    st.caption("Each vantage's 1Q-ahead revenue forecast (made in the "
-               "immediately preceding quarter) vs what actually landed — "
-               "the engine's track record.")
+    st.caption("For each quarter, the forecast made one quarter earlier "
+               "vs what actually landed — the engine's track record.")
 
 with tabs[4]:
     st.subheader("Forecast accuracy & systematic bias")
@@ -491,8 +497,9 @@ with tabs[4]:
     st.dataframe(b[["driver", "n", "mape_pct", "bias_$K",
                     "bias_pct_of_avg_abs_actual"]],
                  width="stretch", hide_index=True)
-    st.caption("MAPE = mean |error| as % of actual; signed bias = mean "
-               "(actual − forecast), in $K and as % of mean |actual|.")
+    st.caption("MAPE = average forecast error as a % of actual revenue. "
+               "Bias = average miss (actual − forecast); + means we "
+               "under-forecast, − means we over-forecast.")
 
     st.markdown("**Bias by sample half — persistent or fading?**")
     bh = bias_by_half()
@@ -507,14 +514,15 @@ with tabs[4]:
                               "Signed bias, % of avg actual"),
                     width="stretch", key="bias_chart")
     st.caption("First vs last half of the sample — is the bias persistent "
-               "or fading? The offsetting-error pattern (customers +, "
-               "ASRPC −) was a first-half phenomenon; both converged in "
-               "the last half.")
+               "or fading? Early on, customer forecasts ran low while "
+               "ASRPC ran high (the errors offset); both converged in the "
+               "last half.")
 
     st.markdown("**Signal counts per driver (pinned noise floor)**")
     st.dataframe(signal_table(decomp), width="stretch", hide_index=True)
-    st.caption("Signal = |contribution| above the pinned noise floor "
-               "(rankable); n = quarters with a landed actual.")
+    st.caption("signal = the driver moved revenue more than the model's "
+               "own error rate, so it can be ranked. n = number of "
+               "quarters with actual results.")
 
 with st.expander("Method & gates — the discipline behind these numbers"):
     st.markdown(r"""
