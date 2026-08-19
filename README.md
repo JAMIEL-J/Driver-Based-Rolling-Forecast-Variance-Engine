@@ -33,7 +33,6 @@ every chart traces back to the original engine outputs.
 │   ├── raw/                       # Source data — LOCAL ONLY, not committed
 │   │                              # (regenerable via scripts/phase0_data_acquisition)
 │   └── processed/                 # Engine outputs (DuckDB + CSVs) — committed
-├── docs/                          # Phase confirmations, plan, constraints
 └── requirements.txt
 ```
 
@@ -95,5 +94,6 @@ contains everything the dashboard needs (`data/processed/`), and
 
 ## Docs
 
-`docs/` contains the phase confirmation reports (PHASE0..5), the locked project
-plan, the agent constraint file (GEMINI.md), and the skill definition (SKILL.md).
+Phase confirmation reports (PHASE0..5), the locked project plan, the agent
+constraint file (GEMINI.md), and the skill definition (SKILL.md) live in
+`docs/` — kept local only, not committed.

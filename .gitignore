@@ -10,6 +10,9 @@ venv/
 # only data/processed is committed (the dashboard + gates read it)
 data/raw/
 
+# Phase reports / plan / agent docs stay local (not part of the shipped repo)
+docs/
+
 # Tooling / local
 .idea/
 .vscode/
