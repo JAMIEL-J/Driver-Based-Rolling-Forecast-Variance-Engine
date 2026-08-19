@@ -6,6 +6,10 @@ venv/
 *.egg-info/
 .pytest_cache/
 
+# Source data stays local (regenerable via scripts/phase0_data_acquisition);
+# only data/processed is committed (the dashboard + gates read it)
+data/raw/
+
 # Tooling / local
 .idea/
 .vscode/

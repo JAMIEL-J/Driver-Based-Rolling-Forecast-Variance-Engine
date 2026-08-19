@@ -30,8 +30,9 @@ every chart traces back to the original engine outputs.
 │   ├── phase4_variance/           # Decomposition + sensitivity checks
 │   └── phase5_dashboard/          # Dashboard chart-source verification
 ├── data/
-│   ├── raw/                       # Source data (SEC filings, PRs, transcripts)
-│   └── processed/                 # Engine outputs (DuckDB + CSVs)
+│   ├── raw/                       # Source data — LOCAL ONLY, not committed
+│   │                              # (regenerable via scripts/phase0_data_acquisition)
+│   └── processed/                 # Engine outputs (DuckDB + CSVs) — committed
 ├── docs/                          # Phase confirmations, plan, constraints
 └── requirements.txt
 ```
@@ -77,11 +78,20 @@ python scripts/phase5_dashboard/check_dashboard_sources.py  # Every dashboard ch
 
 - `data/raw/` — source data: SEC Company Facts JSON, press releases (`prs/`),
   earnings-call transcripts (`transcripts/`), KPI extraction logs, PR manifest.
-  All public data; fetched once and cached (see `fetch_company_facts.py`).
-- `data/processed/` — engine outputs: `fpa.duckdb` (statements, KPIs, actuals)
-  plus CSVs (`rolling_forecasts.csv`, `forecast_scenarios.csv`,
+  All public data. **Kept local only (gitignored)** — regenerate it with the
+  Phase 0 scripts (`fetch_company_facts.py`, `fetch_prs_edgar.py`,
+  `extract_all_transcripts.py`, ...) before re-running Phase 0/1 checks.
+- `data/processed/` — engine outputs, committed: `fpa.duckdb` (statements,
+  KPIs, actuals) plus CSVs (`rolling_forecasts.csv`, `forecast_scenarios.csv`,
   `variance_decomposition.csv`, `driver_bias.csv`, `forecast_base.csv`,
-  `narratives.csv`).
+  `narratives.csv`). The dashboard and all verification gates read these, so
+  a fresh clone can run the dashboard immediately.
+
+## Deployment (Streamlit Community Cloud)
+
+Point the deploy at `src/fpa/dashboard.py` with `requirements.txt` — the repo
+contains everything the dashboard needs (`data/processed/`), and
+`.streamlit/config.toml` locks the light theme.
 
 ## Docs
 
