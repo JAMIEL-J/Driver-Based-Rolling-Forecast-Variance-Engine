@@ -661,4 +661,4 @@ with tabs[5]:
     )
 
     st.markdown("**Cumulative NI-to-OCF Gap Decomposition (31 quarters)**")
-    st.dataframe(pd.DataFrame(cf_meta.get("gap_ranking", [])), use_container_width=True, hide_index=True)
+    st.dataframe(pd.DataFrame(cf_meta.get("gap_ranking", [])), width="stretch", hide_index=True)
