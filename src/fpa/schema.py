@@ -44,7 +44,19 @@ CREATE TABLE IF NOT EXISTS financials_quarterly (
     inv_cash_flow           DOUBLE,
     fin_cash_flow           DOUBLE,
     depreciation_amortization DOUBLE,
-    share_based_comp        DOUBLE
+    share_based_comp        DOUBLE,
+    -- Cash flow bridge items (thousands USD)
+    cf_deferred_revenue     DOUBLE,
+    cf_accounts_receivable  DOUBLE,
+    cf_accounts_payable     DOUBLE,
+    cf_accrued_liabilities  DOUBLE,
+    cf_prepaid_other_assets DOUBLE,
+    cf_deferred_compensation DOUBLE,
+    cf_amort_sales_commissions DOUBLE,
+    cf_amort_financing_costs DOUBLE,
+    cf_deferred_income_tax  DOUBLE,
+    capex                   DOUBLE,
+    capex_software          DOUBLE
 );
 """
 

@@ -5,6 +5,7 @@ numpy>=1.26
 duckdb>=1.0
 streamlit>=1.30
 plotly>=5.18
+openpyxl>=3.1
 
 # Dev/test
 pytest>=8.0

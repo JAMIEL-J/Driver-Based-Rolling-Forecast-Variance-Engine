@@ -1,0 +1,105 @@
+{
+  "periods_covered": "2019-03-31 .. 2026-09-30",
+  "n_quarters": 31,
+  "fcf_definition": "FCF (SaaS) = Operating Cash Flow - PP&E CapEx (PaymentsToAcquirePropertyPlantAndEquipment) - Capitalized Software (PaymentsToDevelopSoftware)",
+  "cumulative_ni_to_ocf_gap_m": 3385.94,
+  "gap_ranking": [
+    {
+      "component": "Share-Based Compensation (SBC)",
+      "cumulative_usd_m": 2498.39,
+      "share_of_gap_pct": 73.79
+    },
+    {
+      "component": "Deferred Revenue Change",
+      "cumulative_usd_m": 827.58,
+      "share_of_gap_pct": 24.44
+    },
+    {
+      "component": "Depreciation & Amortization (D&A)",
+      "cumulative_usd_m": 605.77,
+      "share_of_gap_pct": 17.89
+    },
+    {
+      "component": "Other Working Capital",
+      "cumulative_usd_m": -415.04,
+      "share_of_gap_pct": -12.26
+    },
+    {
+      "component": "Other Non-Cash",
+      "cumulative_usd_m": -130.76,
+      "share_of_gap_pct": -3.86
+    }
+  ],
+  "seasonality": [
+    {
+      "fiscal_quarter": "Q1",
+      "n_quarters": 8,
+      "avg_ocf_margin_pct": 20.18,
+      "avg_fcf_margin_pct": 14.99,
+      "avg_def_rev_change_m": 26.8,
+      "avg_ocf_to_ni_pos": 13.76
+    },
+    {
+      "fiscal_quarter": "Q2",
+      "n_quarters": 8,
+      "avg_ocf_margin_pct": 11.6,
+      "avg_fcf_margin_pct": 5.87,
+      "avg_def_rev_change_m": 14.56,
+      "avg_ocf_to_ni_pos": 5.14
+    },
+    {
+      "fiscal_quarter": "Q3",
+      "n_quarters": 8,
+      "avg_ocf_margin_pct": 17.8,
+      "avg_fcf_margin_pct": 12.16,
+      "avg_def_rev_change_m": 2.68,
+      "avg_ocf_to_ni_pos": 11.26
+    },
+    {
+      "fiscal_quarter": "Q4",
+      "n_quarters": 7,
+      "avg_ocf_margin_pct": 24.23,
+      "avg_fcf_margin_pct": 18.14,
+      "avg_def_rev_change_m": 67.89,
+      "avg_ocf_to_ni_pos": 21.75
+    }
+  ],
+  "driver_correlations": {
+    "def_rev_vs_net_new_customers_r": 0.2695,
+    "def_rev_vs_rev_qoq_pct_r": -0.0034,
+    "def_rev_vs_rev_yoy_pct_r": 0.0132,
+    "def_rev_pct_of_rev_vs_rev_yoy_r": 0.3794
+  },
+  "top3_qoq_ocf_movements": [
+    {
+      "from_period": "2020-06-30",
+      "to_period": "2020-09-30",
+      "ocf_delta_m": 72.36,
+      "abs_ocf_delta_m": 72.36,
+      "def_rev_change_m": 14.36,
+      "other_wc_change_m": 0.57,
+      "sbc_m": 31.18,
+      "net_income_m": -22.5
+    },
+    {
+      "from_period": "2025-09-30",
+      "to_period": "2025-12-31",
+      "ocf_delta_m": 60.08,
+      "abs_ocf_delta_m": 60.08,
+      "def_rev_change_m": 122.51,
+      "other_wc_change_m": -85.32,
+      "sbc_m": 132.4,
+      "net_income_m": 54.43
+    },
+    {
+      "from_period": "2020-03-31",
+      "to_period": "2020-06-30",
+      "ocf_delta_m": -56.7,
+      "abs_ocf_delta_m": 56.7,
+      "def_rev_change_m": -3.7,
+      "other_wc_change_m": -7.25,
+      "sbc_m": 31.37,
+      "net_income_m": -29.4
+    }
+  ]
+}
