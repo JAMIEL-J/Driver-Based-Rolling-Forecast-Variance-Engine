@@ -1,0 +1,18 @@
+column_name,xbrl_tag,entries_2019_plus,quarter_ends_covered,first_end,last_end,forms,status,notes
+net_income,NetIncomeLoss,139,31,2019-03-31,2026-09-30,"10-K,10-Q",OK,Included in PRD; primary NI
+sbc,ShareBasedCompensation,63,31,2019-03-31,2026-09-30,"10-K,10-Q",OK,Included in PRD; non-cash add-back
+da,DepreciationDepletionAndAmortization,63,31,2019-03-31,2026-09-30,"10-K,10-Q",OK,Included in PRD; non-cash add-back
+cf_deferred_revenue_prd,IncreaseDecreaseInDeferredRevenue,0,0,,,,MISSING,MISSING post-2019; replaced by ContractWithCustomerLiability
+cf_deferred_revenue,IncreaseDecreaseInContractWithCustomerLiability,63,31,2019-03-31,2026-09-30,"10-K,10-Q",OK,Replacement for DeferredRevenue; 31/31 quarters
+cf_accounts_receivable,IncreaseDecreaseInAccountsReceivable,63,31,2019-03-31,2026-09-30,"10-K,10-Q",OK,Included in PRD; asset-change sign (subtract in OCF)
+cf_accounts_payable,IncreaseDecreaseInAccountsPayable,63,31,2019-03-31,2026-09-30,"10-K,10-Q",OK,Supporting WC tag; 31/31 quarters
+cf_accrued_liabilities,IncreaseDecreaseInAccruedLiabilitiesAndOtherOperatingLiabilities,63,31,2019-03-31,2026-09-30,"10-K,10-Q",OK,Supporting WC tag; 31/31 quarters
+cf_prepaid_other_assets,IncreaseDecreaseInPrepaidDeferredExpenseAndOtherAssets,63,31,2019-03-31,2026-09-30,"10-K,10-Q",OK,Supporting WC tag; asset-change sign (subtract in OCF)
+cf_deferred_compensation,IncreaseDecreaseInDeferredCompensation,63,31,2019-03-31,2026-09-30,"10-K,10-Q",OK,Deferred commissions net change; 31/31 quarters
+cf_amort_sales_commissions,AmortizationOfDeferredSalesCommissions,47,31,2019-03-31,2026-09-30,"10-K,10-Q",OK,Footnote disclosure; minor 0.1M rounding in 2019/2021/2022
+cf_amort_financing_costs,AmortizationOfFinancingCostsAndDiscounts,63,31,2019-03-31,2026-09-30,"10-K,10-Q",OK,Non-cash add-back; 31/31 quarters
+cf_deferred_income_tax,DeferredIncomeTaxExpenseBenefit,63,31,2019-03-31,2026-09-30,"10-K,10-Q",OK,Non-cash deferred tax; 31/31 quarters
+cf_lease_liability,IncreaseDecreaseInOperatingLeaseLiability,5,5,2023-03-31,2024-09-30,10-Q,PARTIAL,PARTIAL SERIES (5 quarters 2023Q1-2024Q3); roll into other
+op_cash_flow,NetCashProvidedByUsedInOperatingActivities,63,31,2019-03-31,2026-09-30,"10-K,10-Q",OK,Included in PRD; reported OCF
+capex,PaymentsToAcquirePropertyPlantAndEquipment,63,31,2019-03-31,2026-09-30,"10-K,10-Q",OK,Included in PRD; PP&E CapEx
+capex_software,PaymentsToDevelopSoftware,63,31,2019-03-31,2026-09-30,"10-K,10-Q",OK,Discovered; capitalized software dev costs (used in HubSpot FCF)

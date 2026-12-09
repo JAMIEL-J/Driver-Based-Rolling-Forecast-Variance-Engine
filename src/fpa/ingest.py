@@ -66,6 +66,17 @@ TAG_SET: dict[str, tuple[list[str], str]] = {
     "fin_cash_flow": (["NetCashProvidedByUsedInFinancingActivities"], "flow"),
     "depreciation_amortization": (["DepreciationDepletionAndAmortization"], "flow"),
     "share_based_comp": (["ShareBasedCompensation"], "flow"),
+    "cf_deferred_revenue": (["IncreaseDecreaseInContractWithCustomerLiability"], "flow"),
+    "cf_accounts_receivable": (["IncreaseDecreaseInAccountsReceivable"], "flow"),
+    "cf_accounts_payable": (["IncreaseDecreaseInAccountsPayable"], "flow"),
+    "cf_accrued_liabilities": (["IncreaseDecreaseInAccruedLiabilitiesAndOtherOperatingLiabilities"], "flow"),
+    "cf_prepaid_other_assets": (["IncreaseDecreaseInPrepaidDeferredExpenseAndOtherAssets"], "flow"),
+    "cf_deferred_compensation": (["IncreaseDecreaseInDeferredCompensation"], "flow"),
+    "cf_amort_sales_commissions": (["AmortizationOfDeferredSalesCommissions"], "flow"),
+    "cf_amort_financing_costs": (["AmortizationOfFinancingCostsAndDiscounts"], "flow"),
+    "cf_deferred_income_tax": (["DeferredIncomeTaxExpenseBenefit"], "flow"),
+    "capex": (["PaymentsToAcquirePropertyPlantAndEquipment"], "flow"),
+    "capex_software": (["PaymentsToDevelopSoftware"], "flow"),
 }
 
 QUARTERLY_DUR_DAYS = (80, 95)  # true quarterly duration window
@@ -211,7 +222,7 @@ def ingest_stream_a(companyfacts_path: Path, db_path: Path) -> dict:
     data = load_companyfacts(companyfacts_path)
     gaap = data["facts"]["us-gaap"]
 
-    periods = quarter_ends("2019-03-31", "2026-06-30")
+    periods = quarter_ends("2019-03-31", "2026-09-30")
     summary = {"periods": len(periods), "derived": 0, "missing": [], "units": {}, "tags_used": {}}
 
     rows: dict[date, dict] = {p: {"fiscal_year": p.year, "fiscal_quarter": (p.month - 1) // 3 + 1}
@@ -280,6 +291,8 @@ def ingest_stream_a(companyfacts_path: Path, db_path: Path) -> dict:
     con = duckdb.connect(str(db_path))
     for ddl in ALL_DDL:
         con.execute(ddl)
+    for col in TAG_SET:
+        con.execute(f"ALTER TABLE financials_quarterly ADD COLUMN IF NOT EXISTS {col} DOUBLE")
     con.execute("DELETE FROM financials_quarterly")
     con.execute("DELETE FROM financials_meta")
 
