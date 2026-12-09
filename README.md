@@ -139,3 +139,35 @@ Every claim in the dashboard is gate-checked against the engine files:
 Streamlit Community Cloud: point the deploy at `src/fpa/dashboard.py` with
 `requirements.txt` — the repo contains everything the dashboard needs, and
 `.streamlit/config.toml` locks the light theme.
+
+---
+
+## 💵 Cash Flow Bridge Extension (2019-Q1 → 2026-Q3)
+
+Shows why HubSpot's GAAP Net Income differs from Operating Cash Flow and Free Cash Flow across **31 quarters** (`2019-Q1`–`2026-Q3`).
+
+### Key Findings
+- **Primary NI-to-OCF driver:** **Share-Based Compensation (SBC)** explains **73.79%** (**\$2,498.39M**) of the cumulative **\$3,385.94M** NI-to-OCF gap across all 31 quarters, followed by **Deferred Revenue Change** (**24.44%**, **\$827.58M**) and **D&A** (**17.89%**, **\$605.77M**), partially offset by **Other Working Capital** (**-12.26%**, **-\$415.04M**) and **Other Non-Cash** (**-3.86%**, **-\$130.76M**).
+- **Strong Q4 seasonality:** Q4 averages **24.23% OCF margin** and **18.14% FCF margin** (driven by **\$67.89M** avg deferred revenue inflow from annual renewals), whereas Q2 is the seasonal trough (**11.60% OCF margin**, **5.87% FCF margin**).
+- **Driver linkage:** Normalized deferred revenue (`def_rev_change / revenue`) correlates at **`r = 0.3794`** with YoY revenue growth (`kpi_quarterly`), while raw dollar deferred revenue vs `net_new_customers` is **`r = 0.2695`** (damped by Q4 renewal seasonality).
+- **Top 3 QoQ OCF swings:** `2020-Q2 → 2020-Q3` (**+\$72.36M**), `2025-Q3 → 2025-Q4` (**+\$60.08M** on a +\$122.5M Q4 deferred revenue surge), and `2020-Q1 → 2020-Q2` (**-\$56.70M**).
+
+### Deliverables
+- **Excel Workbook:** [`data/processed/hubspot_cash_flow_bridge.xlsx`](data/processed/hubspot_cash_flow_bridge.xlsx) — 5 sheets (`Data`, `Bridge`, `Analysis`, `Checks`, `Commentary`) with **100% live formulas** in `Bridge` (zero hardcoded numbers).
+- **Streamlit Tab 6:** `Cash Flow Bridge` tab in [`src/fpa/dashboard.py`](src/fpa/dashboard.py) with quarter-selectable bridge waterfall and NI/OCF/FCF trend lines.
+- **Verification Gate:** [`scripts/phase6_cashflow/check_cashflow_bridge.py`](scripts/phase6_cashflow/check_cashflow_bridge.py) (enforces `0.0` unexplained OCF variance across all 31 quarters and zero hardcoded Bridge cells).
+
+### FCF Definition & XBRL Tag Limits
+- **FCF definition:** `FCF (SaaS) = Operating Cash Flow − PP&E CapEx (PaymentsToAcquirePropertyPlantAndEquipment) − Capitalized Software (PaymentsToDevelopSoftware)`. Both `fcf_saas` and `fcf_ppe_only` are reported in `cash_flow_bridge.csv` and the Excel `Bridge` sheet.
+- **Tag substitution:** `IncreaseDecreaseInDeferredRevenue` has **0** entries post-2019 in SEC Company Facts; HubSpot reports deferred revenue cash flows under `IncreaseDecreaseInContractWithCustomerLiability` (**31/31** quarters).
+- **Partial-series tag:** `IncreaseDecreaseInOperatingLeaseLiability` appears in only **5/31** quarters (`2023-Q1`–`2024-Q3`) and is rolled into `other_non_cash`.
+- **Footnote rounding:** `AmortizationOfDeferredSalesCommissions` exhibits minor \$0.1M–\$0.3M annual sum rounding in 2019, 2021, and 2022.
+
+### Hand-Checked Quarters vs SEC Filings ($K)
+| Quarter | Source Filing | Net Income | SBC | D&A | Deferred Rev | Reported OCF | PP&E CapEx | Cap Software | FCF (SaaS) | Bridge Diff |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **2026-Q3** (`2026-09-30`) | Q3 2026 10-Q / 8-K | 82,971 | 127,120 | 46,178 | -23,286 | 238,027 | 16,021 | 38,702 | 183,304 | **0.0** |
+| **2026-Q2** (`2026-06-30`) | Q2 2026 10-Q (6M YTD − Q1) | 43,338 | 128,483 | 44,396 | 21,075 | 222,755 | 19,652 | 39,953 | 163,150 | **0.0** |
+| **2025-Q4** (`2025-12-31`) | FY2025 10-K − 9M 2025 10-Q | 54,426 | 132,399 | 38,569 | 122,508 | 247,430 | 13,450 | 30,269 | 203,711 | **0.0** |
+
+> *Note on 2026-Q3 FCF reconciliation:* GAAP-basis FCF (SaaS) of **\$183.3M** reconciles to HubSpot's Q3 2026 reported non-GAAP FCF of **\$188.0M** after accounting for **\$4.7M** of restructuring cash payments excluded from non-GAAP OCF.

@@ -23,6 +23,7 @@ import sys
 from datetime import date
 from pathlib import Path
 
+import json
 import duckdb
 import pandas as pd
 import plotly.graph_objects as go
@@ -41,6 +42,8 @@ DECOMP = ROOT / "data/processed/variance_decomposition.csv"
 BIAS = ROOT / "data/processed/driver_bias.csv"
 SCEN = ROOT / "data/processed/forecast_scenarios.csv"
 NARR = ROOT / "data/processed/narratives.csv"
+CF_BRIDGE = ROOT / "data/processed/cash_flow_bridge.csv"
+CF_ANALYSIS = ROOT / "data/processed/cash_flow_analysis.json"
 
 st.set_page_config(page_title="HubSpot Rolling Forecast & Variance Engine",
                    page_icon="📊", layout="wide")
@@ -122,6 +125,16 @@ def load_scenarios() -> pd.DataFrame:
 @st.cache_data
 def load_narratives() -> pd.DataFrame:
     return pd.read_csv(NARR)
+
+
+@st.cache_data
+def load_cf_bridge() -> pd.DataFrame:
+    return pd.read_csv(CF_BRIDGE)
+
+
+@st.cache_data
+def load_cf_analysis() -> dict:
+    return json.loads(CF_ANALYSIS.read_text(encoding="utf-8"))
 
 
 @st.cache_data
@@ -270,7 +283,7 @@ st.caption("Project question: which revenue driver carries the highest "
            "only).")
 
 tabs = st.tabs(["Latest quarter", "Forecast vs actual", "Variance waterfall",
-                "Scenarios", "Driver bias & signal"])
+                "Scenarios", "Driver bias & signal", "Cash Flow Bridge"])
 
 with tabs[0]:
     as_of, pe = latest
@@ -545,3 +558,107 @@ with st.expander("Method & gates — the discipline behind these numbers"):
 - **Opex:** EWMA(λ=0.5) adopted via a predefined method gate; flat-mean
   retained as code path.
 """)
+
+with tabs[5]:
+    cf_df = load_cf_bridge()
+    cf_meta = load_cf_analysis()
+    st.subheader("Cash Flow Bridge — Net Income to Operating & Free Cash Flow")
+    st.caption(
+        "Historical GAAP cash flow reconciliation (2019-Q1 → 2026-Q3). "
+        "FCF (SaaS) = Operating Cash Flow − PP&E CapEx − Capitalized Software."
+    )
+
+    cf_periods = cf_df["period_end"].tolist()
+    sel_cf_period = st.selectbox(
+        "Select quarter",
+        options=list(reversed(cf_periods)),
+        index=0,
+        key="cf_period_select",
+    )
+    row = cf_df[cf_df["period_end"] == sel_cf_period].iloc[0]
+
+    c1, c2, c3, c4, c5 = st.columns(5)
+    c1.metric("Net Income", f"${row['net_income'] / 1000:.1f}M")
+    c2.metric("Operating Cash Flow", f"${row['op_cash_flow'] / 1000:.1f}M")
+    c3.metric("Free Cash Flow (SaaS)", f"${row['fcf_saas'] / 1000:.1f}M")
+    c4.metric("NI → OCF Gap", f"${row['ni_to_ocf_gap'] / 1000:+.1f}M")
+    c5.metric("FCF Margin", f"{row['fcf_margin_pct']:.1f}%")
+
+    wf_labels = [
+        "Net Income", "SBC", "D&A", "Other Non-Cash",
+        "Deferred Rev", "Other WC", "Operating CF",
+        "CapEx (PP&E+SW)", "Free Cash Flow",
+    ]
+    wf_values = [
+        row["net_income"] / 1000.0,
+        row["sbc"] / 1000.0,
+        row["da"] / 1000.0,
+        row["other_non_cash"] / 1000.0,
+        row["def_rev_change"] / 1000.0,
+        row["other_wc_change"] / 1000.0,
+        0.0,
+        -row["capex_total"] / 1000.0,
+        0.0,
+    ]
+    wf_measures = [
+        "absolute", "relative", "relative", "relative",
+        "relative", "relative", "total", "relative", "total",
+    ]
+    fig_cf_wf = go.Figure(
+        go.Waterfall(
+            x=wf_labels,
+            y=wf_values,
+            measure=wf_measures,
+            text=[
+                f"${v:+.1f}M" if m == "relative" else f"${(row['net_income'] if i == 0 else (row['op_cash_flow'] if i == 6 else row['fcf_saas'])) / 1000:.1f}M"
+                for i, (v, m) in enumerate(zip(wf_values, wf_measures))
+            ],
+            textposition="outside",
+            increasing={"marker": {"color": "#16a34a"}},
+            decreasing={"marker": {"color": "#dc2626"}},
+            totals={"marker": {"color": "#1d4ed8"}},
+        )
+    )
+    fig_cf_wf.update_layout(
+        title=f"Quarterly Cash Flow Bridge — {sel_cf_period} ($M)",
+        yaxis_title="$M",
+        height=430,
+        margin=dict(t=50, b=40, l=40, r=20),
+    )
+    st.plotly_chart(fig_cf_wf, width="stretch", key="cf_waterfall")
+    st.caption(
+        "How to read: Starts at GAAP Net Income, adds non-cash charges (SBC, D&A, other) "
+        "and working capital changes (deferred revenue shown separately) to reach Operating Cash Flow, "
+        "then deducts PP&E and capitalized software to arrive at Free Cash Flow."
+    )
+
+    fig_cf_trend = go.Figure()
+    for col_name, label, color in [
+        ("net_income", "Net Income ($M)", "#64748b"),
+        ("op_cash_flow", "Operating Cash Flow ($M)", "#1d4ed8"),
+        ("fcf_saas", "Free Cash Flow SaaS ($M)", "#16a34a"),
+    ]:
+        fig_cf_trend.add_trace(
+            go.Scatter(
+                x=cf_df["period_end"],
+                y=cf_df[col_name] / 1000.0,
+                mode="lines+markers",
+                name=label,
+                line=dict(color=color, width=2.5),
+            )
+        )
+    fig_cf_trend.update_layout(
+        title="Net Income vs Operating Cash Flow vs Free Cash Flow (2019-Q1 → 2026-Q3)",
+        yaxis_title="$M",
+        height=400,
+        margin=dict(t=50, b=40, l=40, r=20),
+        legend=dict(orientation="h", yanchor="bottom", y=1.02, xanchor="left", x=0),
+    )
+    st.plotly_chart(fig_cf_trend, width="stretch", key="cf_trend")
+    st.caption(
+        "How to read: Tracks the widening cash conversion gap — SBC and Q4 deferred revenue inflows "
+        "consistently keep Operating and Free Cash Flow well above GAAP Net Income."
+    )
+
+    st.markdown("**Cumulative NI-to-OCF Gap Decomposition (31 quarters)**")
+    st.dataframe(pd.DataFrame(cf_meta.get("gap_ranking", [])), use_container_width=True, hide_index=True)
