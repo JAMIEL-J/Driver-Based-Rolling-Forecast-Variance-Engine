@@ -30,8 +30,8 @@ for period, asrpc, cust, sub, prev in rows:
     if prev is None:
         continue
     avg_cust = (prev + cust) / 2.0
-    implied_end = asrpc * cust / 1000.0        # $K
-    implied_avg = asrpc * avg_cust / 1000.0    # $K
+    implied_end = asrpc * cust / 4000.0        # $K
+    implied_avg = asrpc * avg_cust / 4000.0    # $K
     err_end = 100.0 * (implied_end - sub) / sub
     err_avg = 100.0 * (implied_avg - sub) / sub
     worst_end = max(worst_end, abs(err_end))
