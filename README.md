@@ -22,6 +22,8 @@
 
 ---
 
+![HubSpot Revenue Variance Signal vs Noise Floor](docs/variance_preview.png)
+
 ## ✨ Features
 
 | | |
@@ -29,7 +31,7 @@
 | 🗄️ **30 quarters of actuals** | 2019-Q1 → 2026-Q2 ingested from SEC EDGAR (Company Facts, 8-K press releases) and earnings-call transcripts, cross-checked against primary sources |
 | 🔮 **18-vantage rolling forecast** | 1-quarter-ahead forecasts validated against predefined accuracy gates (drivers ≤ 3% mean abs % error) |
 | 🎯 **11 driver-based scenarios** | Net-adds shocks, ASRPC growth shifts, slowdown-persistence and reversion-to-trend — from a validated revenue identity (`sub_rev = ASRPC × avg customers / 4000`, mean abs err 0.13%) |
-| 🔬 **62-pair variance decomposition** | Price / volume / mix effects per forecast-vs-actual pair, plus net-income effects (revenue, opex, interest, tax) — exact reconciliation, signal separated from noise by a pinned noise floor |
+| 🔬 **62-pair variance decomposition** | Price / volume / mix + residual effects per forecast-vs-actual pair, plus net-income effects (revenue, opex, interest, tax) — exact reconciliation, signal separated from noise by a pinned noise floor |
 | 📝 **Per-pair narratives** | Every pair gets a plain-language explanation of what moved and why |
 | 🖥️ **Streamlit dashboard** | Every chart traces back to the original engine outputs — enforced by an automated verification gate |
 
@@ -47,12 +49,12 @@ SEC EDGAR + press releases + transcripts
         ▼                      ▼                      ▼
   ┌─────────────────────────────────────────────────────────┐
   │            Variance decomposition (62 pairs)            │
-  │      price / volume / mix + revenue / opex / tax        │
+  │      price / volume / mix + residual + opex / tax        │
   └─────────────────────────────────────────────────────────┘
         │
         ▼
   ┌─────────────────────────────────────────────────────────┐
-  │              Streamlit dashboard (5 views)              │
+  │              Streamlit dashboard (6 tabs)              │
   └─────────────────────────────────────────────────────────┘
 ```
 
@@ -62,7 +64,7 @@ Designed for finance review — one glance, no training.
 
 - **Single-column, full-width layout** — every chart gets the entire viewport; no cramped grids, no horizontal scrolling
 - **KPI header cards** — sign-first deltas (`-$14.4M vs forecast`), green = favourable / red = unfavourable, help tooltips on every metric
-- **Five tabbed views** — Latest quarter · Forecast vs actual · Variance waterfall · Scenarios · Driver bias & signal
+- **Six tabbed views** — Latest quarter · Forecast vs actual · Variance waterfall · Scenarios · Driver bias & signal · Cash Flow Bridge
 - **"How to read" captions** under every chart — each visualization explains itself in one line
 - **Consistent $M units** end-to-end (titles, axes, labels, tooltips) with formatted hover labels (`$926.2M`)
 - **Scenario fan with friendly names** — 11 scenarios as lines + markers ("Net adds +1,500", "ASRPC growth +0.30pp"), closest-point hover, styled tooltips
